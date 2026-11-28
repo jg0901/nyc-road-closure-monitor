@@ -1,0 +1,11 @@
+2026-11-28 18:53:39,819 INFO nyc_mobility_lab: run 20261128T185339Z start
+2026-11-28 18:53:39,883 INFO src.ingest: window filter: work_end_date >= '2026-11-01T00:00:00.000' AND work_start_date <= '2027-01-31T23:59:59.999'
+2026-11-28 18:53:46,133 INFO src.ingest: page 1: 1000 rows (offset 0)
+2026-11-28 18:53:46,739 INFO src.ingest: page 2: 1000 rows (offset 1000)
+2026-11-28 18:53:47,157 INFO src.ingest: page 3: 1000 rows (offset 2000)
+2026-11-28 18:53:47,624 INFO src.ingest: page 4: 299 rows (offset 3000)
+2026-11-28 18:53:47,906 INFO src.ingest: raw saved: data/raw/20261128T185339Z.raw.json.gz (3299 rows)
+2026-11-28 18:53:48,077 INFO src.normalize: dropped 172 exact duplicate rows (same key and content)
+2026-11-28 18:53:48,081 INFO src.snapshot: dataset unchanged since 20261123T223711Z; no new snapshot written
+2026-11-28 18:53:48,111 INFO src.report: report written: data/reports/20261128T185339Z.report.json
+2026-11-28 18:53:48,111 INFO nyc_mobility_lab: run 20261128T185339Z success: {'added': 0, 'modified': 0, 'unchanged': 3127, 'missing': 0}
