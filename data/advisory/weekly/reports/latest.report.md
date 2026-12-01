@@ -1,11 +1,11 @@
-# Run 20261129T191309Z — SUCCESS
+# Run 20261201T000232Z — SUCCESS
 
 - Dataset: NYC DOT Weekly Traffic Advisory
 - Source URL: https://www.nyc.gov/html/dot/html/motorist/weektraf.shtml
 - Source last updated (UTC): n/a
-- Fetched at (UTC): 2026-11-29T19:13:09Z
+- Fetched at (UTC): 2026-12-01T00:02:32Z
 - Rows fetched: 18  |  normalized: 18
-- Log: logs/advisory/weekly/20261129T191309Z.log
+- Log: logs/advisory/weekly/20261201T000232Z.log
 
 ## Changes vs 20261127T195547Z
 | added | modified | unchanged | missing |
