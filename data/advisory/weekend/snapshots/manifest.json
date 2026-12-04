@@ -181,6 +181,33 @@
           "1 location(s) listed more than once in the same section; keys suffixed"
         ]
       }
+    },
+    {
+      "run_id": "20261204T194235Z",
+      "snapshot_hash": "6d92ab145dbb15eb6132d76b2bae719ba1b63302f7568f4b15df57cb5d4a07a9",
+      "path": "data/advisory/weekend/snapshots/20261204T194235Z.snapshot.json.gz",
+      "row_count": 158,
+      "fetched_at_utc": "2026-12-04T19:42:36Z",
+      "source_rows_updated_at_utc": null,
+      "raw_path": "data/advisory/weekend/raw/20261204T194235Z.advisory.html.gz",
+      "quality": {
+        "row_count": 158,
+        "ok": false,
+        "by_kind": {
+          "closure": 156,
+          "event": 2
+        },
+        "sections": 5,
+        "updated_flagged": 0,
+        "duplicate_key_count": 0,
+        "null_key_rows": 0,
+        "missing_required": {},
+        "unparseable_dates": {},
+        "absent_fields": [],
+        "parse_warnings": [
+          "1 location(s) listed more than once in the same section; keys suffixed"
+        ]
+      }
     }
   ],
   "runs": [
@@ -452,6 +479,15 @@
       "row_count": 140,
       "fetched_at_utc": "2026-12-03T13:19:24Z",
       "raw_path": "data/advisory/weekend/raw/20261203T131923Z.advisory.html.gz"
+    },
+    {
+      "run_id": "20261204T194235Z",
+      "status": "success",
+      "snapshot_written": true,
+      "snapshot_hash": "6d92ab145dbb15eb6132d76b2bae719ba1b63302f7568f4b15df57cb5d4a07a9",
+      "row_count": 158,
+      "fetched_at_utc": "2026-12-04T19:42:36Z",
+      "raw_path": "data/advisory/weekend/raw/20261204T194235Z.advisory.html.gz"
     }
   ]
 }
