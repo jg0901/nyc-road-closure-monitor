@@ -1,5 +1,5 @@
 {
-  "run_id": "20261204T194235Z",
+  "run_id": "20261205T191356Z",
   "status": "success",
   "error": null,
   "warnings": [
@@ -10,17 +10,17 @@
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
     "dataset_name": "NYC DOT Weekend Traffic Advisory",
     "source_rows_updated_at_utc": null,
-    "fetched_at_utc": "2026-12-04T19:42:36Z",
+    "fetched_at_utc": "2026-12-05T19:13:56Z",
     "pages": 1
   },
   "counts": {
     "rows_fetched": 158,
     "rows_normalized": 158,
     "diff": {
-      "added": 19,
+      "added": 0,
       "modified": 0,
-      "unchanged": 139,
-      "missing": 1
+      "unchanged": 158,
+      "missing": 0
     }
   },
   "quality": {
@@ -43,332 +43,32 @@
   },
   "field_change_counts": {},
   "snapshot": {
-    "run_id": "20261204T194235Z",
+    "run_id": "20261205T191356Z",
     "status": "success",
-    "snapshot_written": true,
+    "snapshot_written": false,
+    "deduplicated_to": "20261204T194235Z",
     "snapshot_hash": "6d92ab145dbb15eb6132d76b2bae719ba1b63302f7568f4b15df57cb5d4a07a9",
     "row_count": 158,
-    "fetched_at_utc": "2026-12-04T19:42:36Z",
-    "raw_path": "data/advisory/weekend/raw/20261204T194235Z.advisory.html.gz"
+    "fetched_at_utc": "2026-12-05T19:13:56Z",
+    "raw_path": "data/advisory/weekend/raw/20261205T191356Z.advisory.html.gz"
   },
-  "compared_to_run_id": "20261202T085649Z",
-  "log_path": "logs/advisory/weekend/20261204T194235Z.log",
+  "compared_to_run_id": "20261204T194235Z",
+  "log_path": "logs/advisory/weekend/20261205T191356Z.log",
   "diff": {
     "counts": {
-      "added": 19,
+      "added": 0,
       "modified": 0,
-      "unchanged": 139,
-      "missing": 1
+      "unchanged": 158,
+      "missing": 0
     },
     "field_change_counts": {},
-    "added": [
-      {
-        "key": "d5eadcece49b1370",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Manhattan",
-          "section_id": "manhattan",
-          "category": null,
-          "name": "West 21st Street between 11th Avenue and Highline (10th Avenue)",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 12:01am Saturday to 9pm Sunday through December 13, 2026 to facilitate crane operation."
-        }
-      },
-      {
-        "key": "58165bff23aa43f4",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Manhattan",
-          "section_id": "manhattan",
-          "category": null,
-          "name": "East 85th Street between 3rd Avenue and 2nd Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 13, 2026 to facilitate crane operation."
-        }
-      },
-      {
-        "key": "5c031cd93dffa9c2",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Manhattan",
-          "section_id": "manhattan",
-          "category": null,
-          "name": "East 85th Street between York Avenue and East End Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 13, 2026 to facilitate crane operation."
-        }
-      },
-      {
-        "key": "13d3ef23545546d1",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Bronx",
-          "section_id": "bronx",
-          "category": null,
-          "name": "East 150th Street between Anthony J Griffith Place and Grand Concourse",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9am to 3pm Monday to Friday through December 31, 2026 for knuckle boom operation."
-        }
-      },
-      {
-        "key": "b5d4f4f1e2ebd4e5",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Bronx",
-          "section_id": "bronx",
-          "category": null,
-          "name": "East 153 Street between Courtlandt Avenue and Melrose Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9am to 2pm Monday to Friday, and 8am to 4pm Saturday through January 5, 2027 to lift and remove materials from roof with use of knuckle boom."
-        }
-      },
-      {
-        "key": "e745752270df6df8",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "North 1st Street between Kent Avenue and River Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9am to 4pm Friday through January 3, 2027 for booming and pouring concrete."
-        }
-      },
-      {
-        "key": "316cf8a520e2c1db",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "East 92nd Street between Ditmas Avenue and Avenue D",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 6am Friday through December 18, 2026 to facilitate crane operation."
-        }
-      },
-      {
-        "key": "e13819eb4ae94906",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Liberty Avenue between Junius Street and Van Sinderen Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 5am to 9pm Saturday and Sunday through December 20, 2026 for mainline track repairs."
-        }
-      },
-      {
-        "key": "fe6a704a180be449",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Liberty Avenue between Van Sinderen Avenue and Snediker Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 5am to 9pm Saturday and Sunday through December 20, 2026 for mainline track repairs."
-        }
-      },
-      {
-        "key": "3a6b56988ca12256",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Van Sinderen Avenue between Glenmore Avenue and Pitkin Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 5am to 9pm Saturday and Sunday through December 20, 2026 for mainline track repairs."
-        }
-      },
-      {
-        "key": "dacf038b3ce221da",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Van Sinderen Avenue between East New York Avenue and Liberty Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be from 5am to 9pm Saturday and Sunday through 12/20/26 for mainline track repairs."
-        }
-      },
-      {
-        "key": "d211fb880bbbd5de",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Van Sinderen Avenue between Liberty Avenue and Glenmore Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 5am to 9pm Saturday and Sunday through December 20, 2026 for mainline track repairs."
-        }
-      },
-      {
-        "key": "9c62d599c87fafe9",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Glenmore Avenue between Junius Street and Van Sinderen Avenue",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 5am to 9pm Saturday and Sunday through December 20, 2026 for mainline track repairs."
-        }
-      },
-      {
-        "key": "7de5c365d692256a",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Brooklyn",
-          "section_id": "brookln",
-          "category": null,
-          "name": "Duffield Street between Fulton Street and Willoughby Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 8am to 5pm Saturday and Sunday to facilitate crane operation."
-        }
-      },
-      {
-        "key": "cc68feaee21be44e",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Curzon Road between 116th Street and 117th Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9am to 4pm Monday to Friday through December 10, 2026 for building inspection from boom truck."
-        }
-      },
-      {
-        "key": "ee2628dc0f7e1668",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Rockaway Freeway Eastbound between Beach 106 Street and Beach 105 Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 5am Friday to Saturday for installation of new circuit breaker house 590A for MTA contract C35327."
-        }
-      },
-      {
-        "key": "edc38512216f8ddf",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Rockaway Freeway Eastbound between Beach 108 Street and Beach 105 Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 5am Friday to Sunday through December 14, 2026 for installation of electrical cable under track level."
-        }
-      },
-      {
-        "key": "60f5dccac12bdc48",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Rockaway Freeway Eastbound between Beach 108 Street and Beach 106 Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 5am Friday to Saturday for installation of new circuit breaker house 590A for MTA contract C35327."
-        }
-      },
-      {
-        "key": "425264e9c35f83c6",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Rockaway Freeway Eastbound between Beach 105 Street and Beach 102 Street",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 5am Friday to Sunday through December 14, 2026 for installation of electrical cable under track level."
-        }
-      }
-    ],
+    "added": [],
     "modified": [],
-    "missing": [
-      {
-        "key": "a0e7940601c461eb",
-        "fields": {
-          "page": "weekend",
-          "kind": "closure",
-          "section": "Queens",
-          "section_id": "queens",
-          "category": null,
-          "name": "Rockaway Freeway Eastbound between Beach 108 Street and Beach 105 Street00",
-          "embargo": null,
-          "updated": false,
-          "streets": {},
-          "description": "This street will be closed from 9pm to 5am Friday to Sunday through December 14, 2026 for installation of electrical cable under track level."
-        }
-      }
-    ],
+    "missing": [],
     "unchanged_keys": [
       "9b9bee905dbded6f",
       "dd87c0a29509e165",
+      "d5eadcece49b1370",
       "10f4e31577af5459",
       "89c8d31e1d4ee1f5",
       "d76e3797c9cb0a1f",
@@ -387,6 +87,8 @@
       "6d6adc85105d832e",
       "c75330753f05e92f",
       "5aaed65cd573a4e5",
+      "58165bff23aa43f4",
+      "5c031cd93dffa9c2",
       "32f87c18250763bb",
       "5e084ee33da28174",
       "1d772d6fe5e18418",
@@ -433,7 +135,9 @@
       "3e5de1f4aa4bf0ac",
       "ff9b002ad4bbf833",
       "e2b9a3fc5f344acd",
+      "13d3ef23545546d1",
       "f1d1298eeee8df30",
+      "b5d4f4f1e2ebd4e5",
       "0c4ac45f48aa09e2",
       "0683a02c33aa025d",
       "ad26d278905a3ef6",
@@ -454,17 +158,26 @@
       "8bdab3899e2f933f",
       "b5d038bf402f1276",
       "672b15124369c586",
+      "e745752270df6df8",
       "746518a600353cc4",
       "1e5c285d11d5c68e",
       "dad428ff573bee16",
       "41eb9401049620a2",
       "62af31b04d6e4079",
       "4b07daff7617449b",
+      "316cf8a520e2c1db",
       "a1c58b707467472d",
+      "e13819eb4ae94906",
+      "fe6a704a180be449",
+      "3a6b56988ca12256",
+      "dacf038b3ce221da",
+      "d211fb880bbbd5de",
+      "9c62d599c87fafe9",
       "12e01d6a189c5b48",
       "7fd34b80f6eef983",
       "78a3450682a8cc04",
       "93660842a052f023",
+      "7de5c365d692256a",
       "e561d21060bbb456",
       "36e44d85ec3ea7ee",
       "3ac75b65479cb72a",
@@ -496,8 +209,13 @@
       "b3942db411b1c3fb",
       "c70d24a04b346d5a",
       "3f2c34c5a4d4777d",
+      "cc68feaee21be44e",
       "cc47efa07d51cd89",
+      "ee2628dc0f7e1668",
+      "edc38512216f8ddf",
+      "60f5dccac12bdc48",
       "2d5dfc128e5c7607",
+      "425264e9c35f83c6",
       "d6d9d78b5deb42d1",
       "5fc520a2182d0af1",
       "9d31bc851188ba94",
