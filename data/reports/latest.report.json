@@ -1,5 +1,5 @@
 {
-  "run_id": "20261205T191353Z",
+  "run_id": "20261206T191521Z",
   "status": "success",
   "error": null,
   "warnings": [],
@@ -8,7 +8,7 @@
     "source_url": "https://data.cityofnewyork.us/resource/i6b5-j7bu.json",
     "dataset_name": "Street Closures due to Construction Activities by Block",
     "source_rows_updated_at_utc": "2026-11-30T13:22:27Z",
-    "fetched_at_utc": "2026-12-05T19:13:53Z",
+    "fetched_at_utc": "2026-12-06T19:15:21Z",
     "pages": 3
   },
   "counts": {
@@ -38,17 +38,17 @@
   },
   "field_change_counts": {},
   "snapshot": {
-    "run_id": "20261205T191353Z",
+    "run_id": "20261206T191521Z",
     "status": "success",
     "snapshot_written": false,
     "deduplicated_to": "20261201T000228Z",
     "snapshot_hash": "63b0ee065c2029007a0792433b4b07cde1bd94458e365e854f7e9585b3b468db",
     "row_count": 2647,
-    "fetched_at_utc": "2026-12-05T19:13:53Z",
-    "raw_path": "data/raw/20261205T191353Z.raw.json.gz"
+    "fetched_at_utc": "2026-12-06T19:15:21Z",
+    "raw_path": "data/raw/20261206T191521Z.raw.json.gz"
   },
   "compared_to_run_id": "20261201T000228Z",
-  "log_path": "logs/20261205T191353Z.log",
+  "log_path": "logs/20261206T191521Z.log",
   "diff": {
     "counts": {
       "added": 0,
