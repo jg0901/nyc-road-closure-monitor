@@ -119,6 +119,30 @@
         ],
         "absent_fields": []
       }
+    },
+    {
+      "run_id": "20261208T002902Z",
+      "snapshot_hash": "691e81f6116ba9be1e917db75866f7aaf5e90171d6e9525d460bfa59c4319a0e",
+      "path": "data/snapshots/20261208T002902Z.snapshot.json.gz",
+      "row_count": 1788,
+      "fetched_at_utc": "2026-12-08T00:29:02Z",
+      "source_rows_updated_at_utc": "2026-12-07T13:21:37Z",
+      "raw_path": "data/raw/20261208T002902Z.raw.json.gz",
+      "quality": {
+        "row_count": 1895,
+        "output_rows": 1788,
+        "ok": true,
+        "exact_duplicate_rows": 107,
+        "duplicate_key_count": 0,
+        "duplicate_keys_sample": {},
+        "null_key_rows": 0,
+        "missing_required": {},
+        "unparseable_dates": {},
+        "unexpected_fields": [
+          "the_geom"
+        ],
+        "absent_fields": []
+      }
     }
   ],
   "runs": [
@@ -426,6 +450,15 @@
       "row_count": 2647,
       "fetched_at_utc": "2026-12-06T19:15:21Z",
       "raw_path": "data/raw/20261206T191521Z.raw.json.gz"
+    },
+    {
+      "run_id": "20261208T002902Z",
+      "status": "success",
+      "snapshot_written": true,
+      "snapshot_hash": "691e81f6116ba9be1e917db75866f7aaf5e90171d6e9525d460bfa59c4319a0e",
+      "row_count": 1788,
+      "fetched_at_utc": "2026-12-08T00:29:02Z",
+      "raw_path": "data/raw/20261208T002902Z.raw.json.gz"
     }
   ]
 }
