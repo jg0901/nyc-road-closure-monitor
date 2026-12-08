@@ -1,0 +1,1236 @@
+{
+  "run_id": "20261208T222137Z",
+  "status": "success",
+  "error": null,
+  "warnings": [
+    "1 location(s) listed more than once in the same section; keys suffixed"
+  ],
+  "source": {
+    "source_id": "nyc_dot_weekend_traffic_advisory",
+    "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
+    "dataset_name": "NYC DOT Weekend Traffic Advisory",
+    "source_rows_updated_at_utc": null,
+    "fetched_at_utc": "2026-12-08T22:21:38Z",
+    "pages": 1
+  },
+  "counts": {
+    "rows_fetched": 152,
+    "rows_normalized": 152,
+    "diff": {
+      "added": 30,
+      "modified": 3,
+      "unchanged": 119,
+      "missing": 36
+    }
+  },
+  "quality": {
+    "row_count": 152,
+    "ok": false,
+    "by_kind": {
+      "closure": 151,
+      "event": 1
+    },
+    "sections": 5,
+    "updated_flagged": 0,
+    "duplicate_key_count": 0,
+    "null_key_rows": 0,
+    "missing_required": {},
+    "unparseable_dates": {},
+    "absent_fields": [],
+    "parse_warnings": [
+      "1 location(s) listed more than once in the same section; keys suffixed"
+    ]
+  },
+  "field_change_counts": {
+    "description": 3
+  },
+  "snapshot": {
+    "run_id": "20261208T222137Z",
+    "status": "success",
+    "snapshot_written": true,
+    "snapshot_hash": "ff2d20cb0bf00cfb995604b17919c28bb213efa69be82e3db5a69c6da5549a1b",
+    "row_count": 152,
+    "fetched_at_utc": "2026-12-08T22:21:38Z",
+    "raw_path": "data/advisory/weekend/raw/20261208T222137Z.advisory.html.gz"
+  },
+  "compared_to_run_id": "20261204T194235Z",
+  "log_path": "logs/advisory/weekend/20261208T222137Z.log",
+  "diff": {
+    "counts": {
+      "added": 30,
+      "modified": 3,
+      "unchanged": 119,
+      "missing": 36
+    },
+    "field_change_counts": {
+      "description": 3
+    },
+    "added": [
+      {
+        "key": "d28fa47c5cbb4e83",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 13th Street between 6th Avenue and 7th Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 27, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "ca5268a9be80c00a",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 24 Street between 6th Avenue and 5th Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 12:01am to 5:59am Friday through December 18, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "0066e20ad3212e83",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 65th Street between Lexington Avenue and 3rd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday to facilitate crane operation."
+        }
+      },
+      {
+        "key": "4a61be2be8a64377",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 67th Street between Lexington Avenue and 3rd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 6pm Sunday through December 27, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "42f0fa86acf89ce2",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 74th Street between West End Avenue and Broadway",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm Saturday through December 26, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "e03949bc3f8cd2e4",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 92 Street between Broadway and West End Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 20, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "48b83e0e74435895",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 108th Street between 3rd Avenue and Lexington Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday to facilitate crane operation."
+        }
+      },
+      {
+        "key": "fdfb9cf6a93ec27f",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 111 Street between Park Avenue and Madison Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through January 12, 2027 for boom truck and concrete pump for new building construction."
+        }
+      },
+      {
+        "key": "b8d18a3c9d55a58d",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "Charles Street between Bleecker Street and West 4th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 20, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "8242cb65de378c19",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "FDR Drive Gouverneur Slip West and Montgomery Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9pm to 5am Friday and Saturday for Montgomery Street flood gate installation and testing."
+        }
+      },
+      {
+        "key": "a9ad4020a6619528",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "FDR Drive between 105th Street and East 106th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 8pm Saturday and Sunday through December 20, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "c023b30d5656c337",
+        "fields": {
+          "page": "weekend",
+          "kind": "event",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": "Festivals, Parades and Events",
+          "name": "5th Avenue Holiday Open Streets 2026",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "The following streets will be closed Sunday December 13th, 2026, 5th Avenue Holiday Open Streets 2026 event at the Discretion of the NYPD in Manhattan"
+        }
+      },
+      {
+        "key": "a82ad4ad2ee7db00",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": "Festivals, Parades and Events",
+          "name": "Location(s)",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "5th Avenue between 57th Street and 47th Street"
+        }
+      },
+      {
+        "key": "47909d3f737f9b0d",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Woodycrest Avenue between East 161st Street and East 162nd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through January 6, 2027 for booming and pouring concrete."
+        }
+      },
+      {
+        "key": "13ecdb17c16150c1",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East Tremont Avenue between Van Nest Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 10pm to 5am nightly through December 18, 2026 for crane-structural steel erection operation for contract D900059."
+        }
+      },
+      {
+        "key": "259002a44e31751e",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Henwood Place between Walton Avenue and Dead End",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 24, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "6aa32fb8f533f4ff",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Mount Hope Place between Jerome Avenue and Walton Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 2pm Monday to Friday (when school is in session), and 9am to 4pm Monday to Friday (when school is not in session), 8am to 6pm Saturday, and 9am to 6pm Sunday through January 10, 2027 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "d84f5c97dee626f8",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "North 6th Street between Wythe Avenue and Berry Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 5pm Monday to Friday through December 18, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "b9aa726e2377b4fd",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "East 2nd Street between Elmwood Avenue and Avenue I",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "8493dbab6328b4ce",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "49th Street between 16th Avenue and 17th Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday through December 20, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "ab4a73228f1a3dd4",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Broadway between Roebling Street and Havemeyer Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 10pm to 6am Friday to MTA contract job# R-50804 concession & billboards."
+        }
+      },
+      {
+        "key": "73f19192c8127bf1",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Avenue I between McDonald Avenue and East 2nd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "06cf241df72db786",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Avenue J between McDonald Avenue and East 2nd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "9756c4e4ba2105a4",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Avenue N between McDonald Avenue and East 2nd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "04ce75fca4f47b71",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Elmwood Avenue between McDonald Avenue and East 2nd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "8fa56783fd84161c",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Elmwood Avenue between East 2nd Street and East 3rd Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 4pm Monday to Friday through December 24, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "d3aea5a9eef21924",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "31st Road between Linden Place and 137th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 7am to 5pm Monday to Saturday through March 8, 2027 for pump station and force main installation."
+        }
+      },
+      {
+        "key": "da5964b1bb86a3f1",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "38th Avenue between Main Street and 138th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through January 2, 2027 to facilitate crane operation and knuckle boom operations for new building erection and installation/removal of materials and/or equipment."
+        }
+      },
+      {
+        "key": "967abc22c8aa79d5",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "52nd Street between Roosevelt Avenue and Queens Boulevard",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 5am Saturday to 7pm Sunday through December 20, 2026 for MTA contract A-46026 (5) five stations rehab."
+        }
+      },
+      {
+        "key": "01ad7293c22c84f3",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "69th Street between 41st Avenue and Roosevelt Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 5am Saturday to 7pm Sunday through December 20, 2026 for MTA contract A-46026 (5) five stations rehab."
+        }
+      }
+    ],
+    "modified": [
+      {
+        "key": "5aaed65cd573a4e5",
+        "changes": {
+          "description": {
+            "from": "This street will be closed from 8am to 4pm Saturday through December 5, 2026 for building inspection from boom truck.",
+            "to": "This street will be closed from 8am to 4pm Saturday through December 20, 2026 for building inspection from boom truck."
+          }
+        }
+      },
+      {
+        "key": "60033ae9e9ba83eb",
+        "changes": {
+          "description": {
+            "from": "This street will be closed from 8am to 8pm Saturday and Sunday through December 6, 2026 to facilitate crane operation.",
+            "to": "This street will be closed from 8am to 8pm Saturday and Sunday through December 20, 2026 to facilitate crane operation."
+          }
+        }
+      },
+      {
+        "key": "36e44d85ec3ea7ee",
+        "changes": {
+          "description": {
+            "from": "This street will be closed from 9am to 4pm Friday through December 10, 2026 for booming and concrete pour.",
+            "to": "This street will be closed from 9am to 4pm Friday through January 8, 2027 for booming and concrete pour."
+          }
+        }
+      }
+    ],
+    "missing": [
+      {
+        "key": "dd87c0a29509e165",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 18th Street between Park Avenue South and Irving Place",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 6, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "c75330753f05e92f",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 81st Street between Amsterdam Avenue and Broadway",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm Saturday for building inspection and minor repairs from boom truck."
+        }
+      },
+      {
+        "key": "5e084ee33da28174",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 87th Street between Columbus Avenue and Amsterdam Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm Saturday through December 5, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "0b517d294b90b274",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 90th Street between 3rd Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm Saturday through December 5, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "8d1ca4bd31d4899a",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 93rd Street between Park Avenue and Madison Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm Saturday through December 5, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "e33f252e5621699c",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 99th Street between West End Avenue and Riverside Drive",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 3pm Friday through December 4, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "bab0760cb152b59c",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 101st Street between Park Avenue and Lexington Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through December 8, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "1169bfb423dd425e",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 103rd Street between Riverside Drive and West End Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday and 9am to 6pm Sunday through December 5, 2026 for use of knuckle boom for lifting/hoisting materials to roof."
+        }
+      },
+      {
+        "key": "dbdcd4cb18ce0967",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 108th Street between 1st Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed 9am to 4pm Friday through December 10, 2026 for test pits and borings for Second Avenue Subway."
+        }
+      },
+      {
+        "key": "e0ba1ddc7c5b4898",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "West 109 Street between Broadway and Amsterdam Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday and 9am to 6pm Sunday through December 6, 2026 for removing and replacing mechanical equipment and materials."
+        }
+      },
+      {
+        "key": "2b6869bf736a5c3a",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 110th Street between 1st Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday Friday (when school is not in session), and 9am 2pm Monday to Friday (when school is in session) through December 10, 2026 for test pits and borings for Second Avenue Subway."
+        }
+      },
+      {
+        "key": "0bedf6b03141bab3",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 110th Street between 2nd Avenue and 3rd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday Friday (when school is not in session), and 9am 2pm Monday to Friday (when school is in session) through December 10, 2026 for test pits and borings for Second Avenue Subway."
+        }
+      },
+      {
+        "key": "6e13d510f24d6fbd",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 124th Street between 3rd Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday and 9am to 6pm Sunday through December 6, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "3f90f7c84b7fdb37",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "Charles Street between Bleecker Street and West 4 Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 11, 2026 to lift and remove materials from roof with use of knuckle boom."
+        }
+      },
+      {
+        "key": "3e5de1f4aa4bf0ac",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "FDR Drive service Road between East 105th Street and East 106th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 8pm Saturday and Sunday through December 6, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "f1d1298eeee8df30",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 153rd Street between 3rd Avenue and Bergen Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through December 5, 2026 for new building/booming."
+        }
+      },
+      {
+        "key": "ad26d278905a3ef6",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 179th Street between Jerome Avenue and Walton Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm, and 8am to 9pm Saturday and Sunday through December 6, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "0088c39a9893ecb9",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 181st Street between Jerome Avenue and Walton Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 4pm, and 8am to 9pm Saturday and Sunday through December 6, 2026 for mainline track repairs."
+        }
+      },
+      {
+        "key": "8e39275e4e0fdfcd",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Evergreen Avenue between Bruckner Boulevard and Watson Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 4pm to 8pm Friday through December 8, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "ef714a244c046601",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Mt. Hope Place between Jerome Avenue and Walton Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday and 9am to 6pm Sunday through December 11, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "41eb9401049620a2",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "3rd Place between Clinton Street and Court Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 11, 2026 for water sewer relay."
+        }
+      },
+      {
+        "key": "93660842a052f023",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Arlington Avenue between Hale Avenue and Norwood Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed 24/7 through December 6, 2026 for construction of new headhouse and girder repair."
+        }
+      },
+      {
+        "key": "7de5c365d692256a",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Duffield Street between Fulton Street and Willoughby Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 5pm Saturday and Sunday to facilitate crane operation."
+        }
+      },
+      {
+        "key": "e561d21060bbb456",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Fulton Street between Hale Avenue and Norwood Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed 24/7 through December 6, 2026 for construction of new headhouse and girder repair."
+        }
+      },
+      {
+        "key": "80ade3958ba01c24",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Kent Avenue between Myrtle Avenue and Park Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday and 9am to 6pm Sunday through December 6, 2026 knuckle boom operations to deliver condensers."
+        }
+      },
+      {
+        "key": "f5b6c1839b9c8793",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "Harman Street between Wilson Avenue and Myrtle Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through February 26, 2027 for concrete work and bigger deliveries."
+        }
+      },
+      {
+        "key": "ecada37be1ef0bda",
+        "fields": {
+          "page": "weekend",
+          "kind": "event",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": "Festivals, Parades and Events",
+          "name": "Santa Land 7th Annual Community Parade",
+          "embargo": null,
+          "updated": false,
+          "streets": {
+            "Formation": [
+              "Washington Avenue between Atlantic Avenue and Dean Street"
+            ],
+            "Route": [
+              "Washington Avenue between Atlantic Avenue and Eastern Parkway",
+              "Eastern Parkway between Washington Avenue and Plaza Street East",
+              "Vanderbilt Avenue between Plaza Street East and Atlantic Avenue",
+              "Atlantic Avenue between Vanderbilt Avenue and Fort Greene Place"
+            ],
+            "Dispersal": [
+              "Atlantic Avenue between Fort Greene Place and Flatbush Avenue"
+            ]
+          },
+          "description": "The following streets will be closed Saturday December 5th, 2026, for Santa Land 7th Annual Community Parade event at the Discretion of the NYPD in Brooklyn"
+        }
+      },
+      {
+        "key": "172ae85dd88b914f",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "54th Street between Roosevelt Avenue and Queens Boulevard",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 2pm Monday to Friday through December 3, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "ce1704dde2244cb8",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "55th Street between Queens Boulevard and Roosevelt Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 2pm Monday to Friday through December 3, 2026 to facilitate crane operation."
+        }
+      },
+      {
+        "key": "b3942db411b1c3fb",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Cornelia Street between Wyckoff Avenue and Cypress Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday to facilitate crane operation."
+        }
+      },
+      {
+        "key": "cc68feaee21be44e",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Curzon Road between 116th Street and 117th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through December 10, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "cc47efa07d51cd89",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Curzon Road between 117th Street and 118th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Monday to Friday through December 10, 2026 for building inspection from boom truck."
+        }
+      },
+      {
+        "key": "ee2628dc0f7e1668",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Rockaway Freeway Eastbound between Beach 106 Street and Beach 105 Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9pm to 5am Friday to Saturday for installation of new circuit breaker house 590A for MTA contract C35327."
+        }
+      },
+      {
+        "key": "60f5dccac12bdc48",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Rockaway Freeway Eastbound between Beach 108 Street and Beach 106 Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9pm to 5am Friday to Saturday for installation of new circuit breaker house 590A for MTA contract C35327."
+        }
+      },
+      {
+        "key": "f13c8bc429da4939",
+        "fields": {
+          "page": "weekend",
+          "kind": "event",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": "Festivals, Parades and Events",
+          "name": "Parade on Rockaway",
+          "embargo": null,
+          "updated": false,
+          "streets": {
+            "Formation": [
+              "130th Street between Foch Boulevard and Rockaway Boulevard"
+            ],
+            "Route": [
+              "Rockaway Boulevard between 130th Street and 143rd Street"
+            ],
+            "Dispersal": [
+              "143rd Street between Sutter Avenue and Rockaway Boulevard"
+            ]
+          },
+          "description": "The following streets will be closed Saturday December 5th, 2026, for the Parade on Rockaway event at the Discretion of the NYPD in Queens"
+        }
+      },
+      {
+        "key": "4fe9f50eba43280d",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Staten Island",
+          "section_id": "statenisland",
+          "category": null,
+          "name": "Greenleaf Avenue between Post Avenue and Marion Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 4pm to 10pm Monday through December 7, 2026 for equipment delivery utilizing knuckle boom."
+        }
+      }
+    ],
+    "unchanged_keys": [
+      "9b9bee905dbded6f",
+      "d5eadcece49b1370",
+      "10f4e31577af5459",
+      "89c8d31e1d4ee1f5",
+      "d76e3797c9cb0a1f",
+      "e8d326c14a177cb5",
+      "5405273d6cc7d465",
+      "2cbcb77a89976064",
+      "0316bb8e4d1c175a",
+      "394ca5547c26b288",
+      "24993232e2ecf102",
+      "6fa8e3d8d95bce19",
+      "c8fa3bfb0b434181",
+      "dfef88015aecf5ed",
+      "74058151b0aa5362",
+      "4677ec784abafff2",
+      "95a692937a8631bf",
+      "6d6adc85105d832e",
+      "58165bff23aa43f4",
+      "5c031cd93dffa9c2",
+      "32f87c18250763bb",
+      "1d772d6fe5e18418",
+      "d1564fc6214fac3f",
+      "d355b55126b3793f",
+      "ed41fa43d54a3949",
+      "8fc0d49df56933f3",
+      "6327941d09e0095f",
+      "90b642390d857bf2",
+      "be5a2b3bfe1df54d",
+      "0d0b01fcdb7b340a",
+      "f2ec2df3c209c306",
+      "b92bd4d778a10e73",
+      "740895bb86ee44b7",
+      "7dfcc4a420f1f313",
+      "df6646e44e49bdea",
+      "1e15b543d127b347",
+      "f347595489a122d3",
+      "906167b1f79365b3",
+      "3ba7af1dfecd40e9",
+      "c0e0ff843a6b648e",
+      "0bf2fea41a640a8d",
+      "3090fa65b01e0734",
+      "b281c50408178122",
+      "4fc25579ebe11de5",
+      "bb24c69531e66398",
+      "33cd8a3c69e4107e",
+      "d9a37ebd00e73bc7",
+      "bda9adf3464847eb",
+      "bda9adf3464847eb-2",
+      "bda9adf3464847eb-3",
+      "ff9b002ad4bbf833",
+      "e2b9a3fc5f344acd",
+      "13d3ef23545546d1",
+      "b5d4f4f1e2ebd4e5",
+      "0c4ac45f48aa09e2",
+      "0683a02c33aa025d",
+      "f3f2c4a6d2779024",
+      "4e873d61981842de",
+      "04b082550a88a51d",
+      "d3318e5c3999bdbb",
+      "1ef0b80bb138c6b8",
+      "19f95e3af0afdc32",
+      "0ecb4c7954177520",
+      "e2ff44e1b55b6a98",
+      "af73fc14029c1920",
+      "141071e30f89717d",
+      "2822aaea634545b6",
+      "8bdab3899e2f933f",
+      "b5d038bf402f1276",
+      "672b15124369c586",
+      "e745752270df6df8",
+      "746518a600353cc4",
+      "1e5c285d11d5c68e",
+      "dad428ff573bee16",
+      "62af31b04d6e4079",
+      "4b07daff7617449b",
+      "316cf8a520e2c1db",
+      "a1c58b707467472d",
+      "e13819eb4ae94906",
+      "fe6a704a180be449",
+      "3a6b56988ca12256",
+      "dacf038b3ce221da",
+      "d211fb880bbbd5de",
+      "9c62d599c87fafe9",
+      "12e01d6a189c5b48",
+      "7fd34b80f6eef983",
+      "78a3450682a8cc04",
+      "3ac75b65479cb72a",
+      "244ef8867971b6ae",
+      "cdc2b0337cb48040",
+      "bc92b0ce1d7b04cf",
+      "e4b7ba191d1ba23b",
+      "705a05a020ab03e7",
+      "7ef76cfcf36da626",
+      "c34c94557a195011",
+      "d0f1a435cb5249ec",
+      "1a62fc5f0073973b",
+      "01ae2f312bbd5b47",
+      "204bdb57b34822e7",
+      "9a378d819a0a8406",
+      "f20c3f3703cb870f",
+      "caaea6481ee3fb56",
+      "7aa4efebbbe5ff3e",
+      "e0888acb1a5db3c3",
+      "c059d73db7118eb2",
+      "4e80b50b9c4f7cfe",
+      "56a7bfcb0b35315b",
+      "8ad45d2591e41e75",
+      "c70d24a04b346d5a",
+      "3f2c34c5a4d4777d",
+      "edc38512216f8ddf",
+      "2d5dfc128e5c7607",
+      "425264e9c35f83c6",
+      "d6d9d78b5deb42d1",
+      "5fc520a2182d0af1",
+      "9d31bc851188ba94",
+      "0f51dbfe0ff43487",
+      "a3a08ac9318d5d07",
+      "90f0bca49b7e52b9"
+    ]
+  }
+}
