@@ -1,5 +1,5 @@
 {
-  "run_id": "20261208T222123Z",
+  "run_id": "20261210T012822Z",
   "status": "success",
   "error": null,
   "warnings": [],
@@ -8,17 +8,17 @@
     "source_url": "https://data.cityofnewyork.us/resource/i6b5-j7bu.json",
     "dataset_name": "Street Closures due to Construction Activities by Block",
     "source_rows_updated_at_utc": "2026-12-08T20:02:56Z",
-    "fetched_at_utc": "2026-12-08T22:21:23Z",
+    "fetched_at_utc": "2026-12-10T01:28:22Z",
     "pages": 2
   },
   "counts": {
     "rows_fetched": 1937,
     "rows_normalized": 1937,
     "diff": {
-      "added": 57,
+      "added": 0,
       "modified": 0,
-      "unchanged": 1769,
-      "missing": 19
+      "unchanged": 1826,
+      "missing": 0
     }
   },
   "quality": {
@@ -38,1094 +38,30 @@
   },
   "field_change_counts": {},
   "snapshot": {
-    "run_id": "20261208T222123Z",
+    "run_id": "20261210T012822Z",
     "status": "success",
-    "snapshot_written": true,
+    "snapshot_written": false,
+    "deduplicated_to": "20261208T222123Z",
     "snapshot_hash": "2319c4dc8ebc7055ea98732b119caf6459b2073634caa7852b01292f17d7d34c",
     "row_count": 1826,
-    "fetched_at_utc": "2026-12-08T22:21:23Z",
-    "raw_path": "data/raw/20261208T222123Z.raw.json.gz"
+    "fetched_at_utc": "2026-12-10T01:28:22Z",
+    "raw_path": "data/raw/20261210T012822Z.raw.json.gz"
   },
-  "compared_to_run_id": "20261208T002902Z",
-  "log_path": "logs/20261208T222123Z.log",
+  "compared_to_run_id": "20261208T222123Z",
+  "log_path": "logs/20261210T012822Z.log",
   "diff": {
     "counts": {
-      "added": 57,
+      "added": 0,
       "modified": 0,
-      "unchanged": 1769,
-      "missing": 19
+      "unchanged": 1826,
+      "missing": 0
     },
     "field_change_counts": {},
-    "added": [
-      {
-        "key": "E58C402943E250F197DD3AAC7EF748AC431FAA0602D258E7882152052D27BFEF",
-        "fields": {
-          "segmentid": "4875",
-          "oft": "570083525908553000",
-          "onstreetname": "DINSMORE STREET",
-          "fromstreetname": "DEAD END",
-          "tostreetname": "VICTORY BOULEVARD",
-          "borough_code": "S",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-03-08",
-          "purpose": "MAJOR INSTALLATIONS - TELEPHONE"
-        }
-      },
-      {
-        "key": "864603DB3AA5BB21932D041F0FC734BA85E90C57EBD27624728B2D656C87508E",
-        "fields": {
-          "segmentid": "10231",
-          "oft": "529325522270532900",
-          "onstreetname": "FOX BEACH AVENUE",
-          "fromstreetname": "CEDAR GROVE AVENUE",
-          "tostreetname": "HETT AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-03-07",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "48666CF13AA819315F5249B63B72D5F3E846E6DB741DBA375E5A19F93412DB01",
-        "fields": {
-          "segmentid": "10573",
-          "oft": "529325532900539250",
-          "onstreetname": "FOX BEACH AVENUE",
-          "fromstreetname": "HETT AVENUE",
-          "tostreetname": "MILL ROAD",
-          "borough_code": "S",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-03-07",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "4F1A624CB92BDD3BAE0B2371391B8008C0944CB103E5338F8F7CC46F9741D251",
-        "fields": {
-          "segmentid": "11715",
-          "oft": "527542521457541320",
-          "onstreetname": "EMERSON AVENUE",
-          "fromstreetname": "CARLTON PLACE",
-          "tostreetname": "OCEAN TERRACE",
-          "borough_code": "S",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-06",
-          "purpose": "TRIBUTARY INSTALL - GAS"
-        }
-      },
-      {
-        "key": "EBFFBD0E271128B07A11A60BC496BF0030B6EF7C16FAA59644CB2187228B5D1D",
-        "fields": {
-          "segmentid": "4833",
-          "oft": "570083525908553000",
-          "onstreetname": "DINSMORE STREET",
-          "fromstreetname": "DEAD END",
-          "tostreetname": "VICTORY BOULEVARD",
-          "borough_code": "S",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-03-08",
-          "purpose": "MAJOR INSTALLATIONS - TELEPHONE"
-        }
-      },
-      {
-        "key": "A83B9B79205870461BB010AF70ACA3AE24A721BEDE6CF063E3D944029F0E8F2C",
-        "fields": {
-          "segmentid": "13327",
-          "oft": "518820525908531260",
-          "onstreetname": "BERTHA PLACE",
-          "fromstreetname": "DEAD END",
-          "tostreetname": "GRYMES HILL ROAD",
-          "borough_code": "S",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-03-07",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "6602A29C12A86556654CBAE4F378D460ABFCCF7453F3672A35C981DF10D7D4B8",
-        "fields": {
-          "segmentid": "23064",
-          "oft": "120425113610132615",
-          "onstreetname": "EXCHANGE ALLEY",
-          "fromstreetname": "BROADWAY",
-          "tostreetname": "TRINITY PLACE",
-          "borough_code": "M",
-          "work_start_date": "2027-01-01",
-          "work_end_date": "2027-04-01",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "72CF87116D327BB9FD12E11C5C1374CBA9EBB2729EE9FCC8282CB94E55440CFC",
-        "fields": {
-          "segmentid": "23064",
-          "oft": "120425113610132615",
-          "onstreetname": "EXCHANGE ALLEY",
-          "fromstreetname": "BROADWAY",
-          "tostreetname": "TRINITY PLACE",
-          "borough_code": "M",
-          "work_start_date": "2027-01-01",
-          "work_end_date": "2027-04-01",
-          "purpose": "CROSSING SIDEWALK"
-        }
-      },
-      {
-        "key": "9C24D7D0337D5E19C4AA61B5948E6FE797E82104925917E784E5F40CE3FC8CA2",
-        "fields": {
-          "segmentid": "23064",
-          "oft": "120425113610132615",
-          "onstreetname": "EXCHANGE ALLEY",
-          "fromstreetname": "BROADWAY",
-          "tostreetname": "TRINITY PLACE",
-          "borough_code": "M",
-          "work_start_date": "2027-01-01",
-          "work_end_date": "2027-04-01",
-          "purpose": "PLACE OPEN CONSTRUCTION DEBRIS CONTAINER"
-        }
-      },
-      {
-        "key": "00D3A7C02B36D95187E8646AA5A6DC41BAF5EC0C11D317C2DF5A34F607F18315",
-        "fields": {
-          "segmentid": "23064",
-          "oft": "120425113610132615",
-          "onstreetname": "EXCHANGE ALLEY",
-          "fromstreetname": "BROADWAY",
-          "tostreetname": "TRINITY PLACE",
-          "borough_code": "M",
-          "work_start_date": "2027-01-01",
-          "work_end_date": "2027-04-01",
-          "purpose": "PLACE MATERIAL ON STREET"
-        }
-      },
-      {
-        "key": "30ABF4C35EC8CFB35E483F59875D0A908D759C74505A7D434DD1760684ED636C",
-        "fields": {
-          "segmentid": "45001",
-          "oft": "347330363030393530",
-          "onstreetname": "HARMAN STREET",
-          "fromstreetname": "MYRTLE AVENUE",
-          "tostreetname": "WILSON AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-01-22",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "A57E11E2DE2A6FDD39E528BD0ED5C8BC0E2B1AAC9D21452A6D1C8650B9414B0C",
-        "fields": {
-          "segmentid": "45001",
-          "oft": "347330363030393530",
-          "onstreetname": "HARMAN STREET",
-          "fromstreetname": "MYRTLE AVENUE",
-          "tostreetname": "WILSON AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-01-22",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "28070503507D918A17F339455D26771650FE32D5306042503591063E9C5391E4",
-        "fields": {
-          "segmentid": "70234",
-          "oft": "226250212820268020",
-          "onstreetname": "EAST 153 STREET",
-          "fromstreetname": "BERGEN AVENUE",
-          "tostreetname": "3 AVENUE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-01-16",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "ECA36ED4FA3D9BDD4DC192F94738BA19AABB4F909039374047D92B6097181F89",
-        "fields": {
-          "segmentid": "70234",
-          "oft": "226250212820268020",
-          "onstreetname": "EAST 153 STREET",
-          "fromstreetname": "BERGEN AVENUE",
-          "tostreetname": "3 AVENUE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-01-16",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "B0EDE4D768E3D244DEEDA33AE793F6AE54E29F4A62CE9483ED64A8BA864D675E",
-        "fields": {
-          "segmentid": "70234",
-          "oft": "226250212820268020",
-          "onstreetname": "EAST 153 STREET",
-          "fromstreetname": "BERGEN AVENUE",
-          "tostreetname": "3 AVENUE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2027-01-16",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "F19EA9F7823B223B84D7BACCCA38E9D9D411B2F2AA2D491F216D3A44FF46DF70",
-        "fields": {
-          "segmentid": "72125",
-          "oft": "232820226670226700",
-          "onstreetname": "FINDLAY AVENUE",
-          "fromstreetname": "EAST 167 STREET",
-          "tostreetname": "EAST 168 STREET",
-          "borough_code": "X",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-14",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "622FAAD753BF8745E61F7F5368D3DFA9F4E886700C55C7A301B38BE3EF9B6AAA",
-        "fields": {
-          "segmentid": "72125",
-          "oft": "232820226670226700",
-          "onstreetname": "FINDLAY AVENUE",
-          "fromstreetname": "EAST 167 STREET",
-          "tostreetname": "EAST 168 STREET",
-          "borough_code": "X",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-14",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "97D4B1EB1087A9909046542A71E80EE68CFE6370475DB4CF4B7D4B3B55F8FA2C",
-        "fields": {
-          "segmentid": "63213",
-          "oft": "427092422970423010",
-          "onstreetname": "228 STREET",
-          "fromstreetname": "145 AVENUE",
-          "tostreetname": "145 ROAD",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-08",
-          "work_end_date": "2026-12-16",
-          "purpose": "DEP CONTRACTOR MAJOR INSTALLATION SEWER"
-        }
-      },
-      {
-        "key": "2413888BF62C6B498AC48810773C0B632E5BA5CFABCC490A5D09302874EF420E",
-        "fields": {
-          "segmentid": "81057",
-          "oft": "275121260017261150",
-          "onstreetname": "WEST 239 STREET",
-          "fromstreetname": "PUTNAM AVENUE WEST",
-          "tostreetname": "REVIEW PLACE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-15",
-          "work_end_date": "2026-12-19",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "D5187CEDAF4DA8628FC5A31111D7B31C64E259E2734BD098BC0BB1FD16FC3CA4",
-        "fields": {
-          "segmentid": "81057",
-          "oft": "275121260017261150",
-          "onstreetname": "WEST 239 STREET",
-          "fromstreetname": "PUTNAM AVENUE WEST",
-          "tostreetname": "REVIEW PLACE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-15",
-          "work_end_date": "2026-12-19",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "E2AE3448C7ADFA7E14BB5940B700CC5D9A00B4EFA919F66F1A94B7C2AA27515A",
-        "fields": {
-          "segmentid": "81057",
-          "oft": "275121260017261150",
-          "onstreetname": "WEST 239 STREET",
-          "fromstreetname": "PUTNAM AVENUE WEST",
-          "tostreetname": "REVIEW PLACE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-15",
-          "work_end_date": "2026-12-19",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "7BD35A4785913FC2A0EBF7A81A6B1FB2E1BAE5781BF34A5D85D859732C5808C8",
-        "fields": {
-          "segmentid": "67941",
-          "oft": "410840409840461090",
-          "onstreetname": "50 STREET",
-          "fromstreetname": "43 AVENUE",
-          "tostreetname": "ROOSEVELT AVENUE",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-01",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "4F4A2260B5F64F72494330E65C663FEC75F10F25A568F559B987B28895C5FDDB",
-        "fields": {
-          "segmentid": "67941",
-          "oft": "410840409840461090",
-          "onstreetname": "50 STREET",
-          "fromstreetname": "43 AVENUE",
-          "tostreetname": "ROOSEVELT AVENUE",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-01",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "F2AEBF6CCB69070AB0E123E3B60B734D0346B920AD42B760AC553717B5B4F190",
-        "fields": {
-          "segmentid": "112441",
-          "oft": "518820525908531260",
-          "onstreetname": "BERTHA PLACE",
-          "fromstreetname": "DEAD END",
-          "tostreetname": "GRYMES HILL ROAD",
-          "borough_code": "S",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-03-07",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "81401E19E5587C8320B52B274BA7A26FB7629DAF1CF7E0EB56E9EED671EE8546",
-        "fields": {
-          "segmentid": "116825",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "28A14DE3FF308C5244F349F5EE7495280BC28897472F55B45DFFD2FF1E1883D5",
-        "fields": {
-          "segmentid": "116825",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "5B5C3EDF10F0910F7AD15E7148FD216AA19DF9850A026902E86767B3FFA5D21E",
-        "fields": {
-          "segmentid": "116825",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "PLACE CRANE OR SHOVEL ON STREET"
-        }
-      },
-      {
-        "key": "ECB4422B0A352F671D7F13E3CDE9C1E0673471CC0A015C580A9E9558EE037A7A",
-        "fields": {
-          "segmentid": "116825",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "BA5A71F1CFB73C1C907BA27722B8A110DDECCCD3B2647D05B89745D8BAD80EE6",
-        "fields": {
-          "segmentid": "116826",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "45B565581C34DBB80BF51D13565174E6C86458C7F21BB610D189E4C41706061F",
-        "fields": {
-          "segmentid": "116826",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "EFD1EE694FC1CC4A0806CFFE48790396F47269113746645F57C76F2156469B82",
-        "fields": {
-          "segmentid": "116826",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "PLACE CRANE OR SHOVEL ON STREET"
-        }
-      },
-      {
-        "key": "29C60709BD3AE68050B137C6A41B4530CE95A112D00533A831507C3A368CBF31",
-        "fields": {
-          "segmentid": "116826",
-          "oft": "408990422590435780",
-          "onstreetname": "38 AVENUE",
-          "fromstreetname": "138 STREET",
-          "tostreetname": "BEND",
-          "borough_code": "Q",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2027-01-03",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "C8DE352B13C50BD4BB70D4B9B67F5A1C4441544B5F66751BECFCEA1176E898DE",
-        "fields": {
-          "segmentid": "114942",
-          "oft": "543170518510521135",
-          "onstreetname": "PEARL STREET",
-          "fromstreetname": "BEND",
-          "tostreetname": "CALVIN STREET",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2027-01-16",
-          "purpose": "REPAIR GAS"
-        }
-      },
-      {
-        "key": "32FA3B088905402690FD1942868B03C4A76B9F2A6FE6DCFEDD9F2C75AFF00066",
-        "fields": {
-          "segmentid": "114852",
-          "oft": "554245525360525908",
-          "onstreetname": "WANDEL AVENUE",
-          "fromstreetname": "CUNARD AVENUE",
-          "tostreetname": "DEAD END",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2026-12-31",
-          "purpose": "REPLACEMENT OF POLES"
-        }
-      },
-      {
-        "key": "FDE875584C2C819C067B2314CD4D6B9F3ECA08145A7FF04F4B44E11DF01CA0BB",
-        "fields": {
-          "segmentid": "114941",
-          "oft": "543170518510521135",
-          "onstreetname": "PEARL STREET",
-          "fromstreetname": "BEND",
-          "tostreetname": "CALVIN STREET",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2027-01-16",
-          "purpose": "REPAIR GAS"
-        }
-      },
-      {
-        "key": "18A05522C886A36090FFF5A07E6885323AE7EC75D787B2C3DC3B43EB991F2879",
-        "fields": {
-          "segmentid": "116435",
-          "oft": "275020207820209820",
-          "onstreetname": "WEST 233 STREET",
-          "fromstreetname": "ALBANY CRESCENT",
-          "tostreetname": "BAILEY AVENUE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-19",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "00E2B215562F20544F0E0F1D61A71F809AEB33C8FE332081EED35672FD6AD2FE",
-        "fields": {
-          "segmentid": "116436",
-          "oft": "275020207820209820",
-          "onstreetname": "WEST 233 STREET",
-          "fromstreetname": "ALBANY CRESCENT",
-          "tostreetname": "BAILEY AVENUE",
-          "borough_code": "X",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-19",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "734DF9DA0D73D741F3B665C7CAB1EA5C1E1BCF3C586A9AAFF2D3F96CCA625C08",
-        "fields": {
-          "segmentid": "114853",
-          "oft": "554245525360525908",
-          "onstreetname": "WANDEL AVENUE",
-          "fromstreetname": "CUNARD AVENUE",
-          "tostreetname": "DEAD END",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2026-12-31",
-          "purpose": "REPLACEMENT OF POLES"
-        }
-      },
-      {
-        "key": "B5AF7C56FF2629204F3D7A036D4C65E35EAD8826B6D755674AF4D49FB861CBF9",
-        "fields": {
-          "segmentid": "114850",
-          "oft": "554245525360525908",
-          "onstreetname": "WANDEL AVENUE",
-          "fromstreetname": "CUNARD AVENUE",
-          "tostreetname": "DEAD END",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2026-12-31",
-          "purpose": "REPLACEMENT OF POLES"
-        }
-      },
-      {
-        "key": "F88F2B58CFC0A98A1B9563F939CABA7597A5424B4B67BE9FDB6BBBFF4CE7A0AA",
-        "fields": {
-          "segmentid": "161743",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "E3775D15CF496F4173E7FD7CFBE24A43AEC8203F1F5416A6BC489D442853A873",
-        "fields": {
-          "segmentid": "161743",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "A7204B32749D6B67C556DFEA9C7F5F30740E7A75E3897968733331AE152C61E3",
-        "fields": {
-          "segmentid": "161743",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "8D077C54D495B3BA70FD9A597A680CB8270F90C32DA5F304F04944708B467953",
-        "fields": {
-          "segmentid": "161744",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "44D60C9E9A7ED8F6AFAC45E3474ACA9F025966791441B529A23B1E0B2749A46D",
-        "fields": {
-          "segmentid": "161744",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "EE9807CA77284DE3C7207E03186AF4D13E1AED266D0E50FC5820038A57CE6957",
-        "fields": {
-          "segmentid": "161744",
-          "oft": "308580305430305580",
-          "onstreetname": "40 STREET",
-          "fromstreetname": "4 AVENUE",
-          "tostreetname": "5 AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-20",
-          "work_end_date": "2027-03-20",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "A6C4B90E5CE3FD68956DC21092042AF678F1349EC9D579E501DB530004B654B7",
-        "fields": {
-          "segmentid": "166539",
-          "oft": "136190124690126890",
-          "onstreetname": "WEST 121 STREET",
-          "fromstreetname": "LENOX AVENUE",
-          "tostreetname": "MT MORRIS PARK WEST",
-          "borough_code": "M",
-          "work_start_date": "2026-12-18",
-          "work_end_date": "2027-01-18",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "FEF9DED60BF0BC31A28DFD5FC82F2E6271454CABC6843EDC0F35988ECE7A51D8",
-        "fields": {
-          "segmentid": "166539",
-          "oft": "136190124690126890",
-          "onstreetname": "WEST 121 STREET",
-          "fromstreetname": "LENOX AVENUE",
-          "tostreetname": "MT MORRIS PARK WEST",
-          "borough_code": "M",
-          "work_start_date": "2026-12-18",
-          "work_end_date": "2027-01-17",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "589E87ADD6B69B5605C3A1E50CB8D5A50010C9C6F850AA4FC88B56E6A6B62AA4",
-        "fields": {
-          "segmentid": "114851",
-          "oft": "554245525360525908",
-          "onstreetname": "WANDEL AVENUE",
-          "fromstreetname": "CUNARD AVENUE",
-          "tostreetname": "DEAD END",
-          "borough_code": "S",
-          "work_start_date": "2026-12-17",
-          "work_end_date": "2026-12-31",
-          "purpose": "REPLACEMENT OF POLES"
-        }
-      },
-      {
-        "key": "906355E799B83FBE3700CAA016CD73A46F54E835DC7076730DC035E57BC29254",
-        "fields": {
-          "segmentid": "166538",
-          "oft": "136190124690126890",
-          "onstreetname": "WEST 121 STREET",
-          "fromstreetname": "LENOX AVENUE",
-          "tostreetname": "MT MORRIS PARK WEST",
-          "borough_code": "M",
-          "work_start_date": "2026-12-18",
-          "work_end_date": "2027-01-18",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "88CDB0A85EF5B27C256099FE6BBBE137878662C7735FE288741F78BA893A8F2D",
-        "fields": {
-          "segmentid": "166538",
-          "oft": "136190124690126890",
-          "onstreetname": "WEST 121 STREET",
-          "fromstreetname": "LENOX AVENUE",
-          "tostreetname": "MT MORRIS PARK WEST",
-          "borough_code": "M",
-          "work_start_date": "2026-12-18",
-          "work_end_date": "2027-01-17",
-          "purpose": "MAJOR INSTALLATION - GAS"
-        }
-      },
-      {
-        "key": "398188C64056158C1ED6930587201E6482236A7912E705015B194657B1627164",
-        "fields": {
-          "segmentid": "282823",
-          "oft": "135670129690144990",
-          "onstreetname": "WEST 95 STREET",
-          "fromstreetname": "RIVERSIDE DRIVE",
-          "tostreetname": "WEST END AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-19",
-          "work_end_date": "2026-12-21",
-          "purpose": "PLACE CRANE OR SHOVEL ON STREET"
-        }
-      },
-      {
-        "key": "0C04D9134B965A1BCF444C12449BE75154957FC301A056FABD776E1C6535DD06",
-        "fields": {
-          "segmentid": "282823",
-          "oft": "135670129690144990",
-          "onstreetname": "WEST 95 STREET",
-          "fromstreetname": "RIVERSIDE DRIVE",
-          "tostreetname": "WEST END AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-19",
-          "work_end_date": "2026-12-21",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "430FD031105E77B89ED8B600276468F9E49E4FD0FFEDEA8EC2C4AA7A429A062A",
-        "fields": {
-          "segmentid": "282823",
-          "oft": "135670129690144990",
-          "onstreetname": "WEST 95 STREET",
-          "fromstreetname": "RIVERSIDE DRIVE",
-          "tostreetname": "WEST END AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-19",
-          "work_end_date": "2026-12-21",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "1999C71B9329F9EB5537E9ED17250B1B06A4D93BA6401EC66A3ACC4F4BBAC586",
-        "fields": {
-          "segmentid": "9017005",
-          "oft": "117490110210124890",
-          "onstreetname": "EAST 25 STREET",
-          "fromstreetname": "3 AVENUE",
-          "tostreetname": "LEXINGTON AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-12",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "9C41B9A61160E94B6A037A0BBE2254A1CAE0BB3851B1A1B0984F8C160DB84C88",
-        "fields": {
-          "segmentid": "9017005",
-          "oft": "117490110210124890",
-          "onstreetname": "EAST 25 STREET",
-          "fromstreetname": "3 AVENUE",
-          "tostreetname": "LEXINGTON AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-12",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "E83773A4D69D48222D18D2A3BDE994A0D9DB7F88FDA802F2F0A0DE8DF85E1AB4",
-        "fields": {
-          "segmentid": "9017006",
-          "oft": "117490110210124890",
-          "onstreetname": "EAST 25 STREET",
-          "fromstreetname": "3 AVENUE",
-          "tostreetname": "LEXINGTON AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-12",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "2F4D49B7970206038626372EA64790A450E1376B9AAE169F140D7D3FA8B93E97",
-        "fields": {
-          "segmentid": "9017006",
-          "oft": "117490110210124890",
-          "onstreetname": "EAST 25 STREET",
-          "fromstreetname": "3 AVENUE",
-          "tostreetname": "LEXINGTON AVENUE",
-          "borough_code": "M",
-          "work_start_date": "2026-12-07",
-          "work_end_date": "2026-12-12",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      }
-    ],
+    "added": [],
     "modified": [],
-    "missing": [
-      {
-        "key": "6F119EBF1E07BD94481102959F2E78849721472752F383C8846D47D046349CB1",
-        "fields": {
-          "segmentid": "9660",
-          "oft": "531100538285543700",
-          "onstreetname": "GREENLEAF AVENUE",
-          "fromstreetname": "MARION STREET",
-          "tostreetname": "POST AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-11-24",
-          "work_end_date": "2026-12-08",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "47A331EC849CACD9F662DB8ECD83756A3A8DDE39EFFBC6AA6A5F6254D9250E91",
-        "fields": {
-          "segmentid": "9660",
-          "oft": "531100538285543700",
-          "onstreetname": "GREENLEAF AVENUE",
-          "fromstreetname": "MARION STREET",
-          "tostreetname": "POST AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-11-24",
-          "work_end_date": "2026-12-08",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "DC378D3C688DCDD1FF7A8AB27EF47634D5ACAF8DE66B667DB47CA8B1546F5841",
-        "fields": {
-          "segmentid": "404",
-          "oft": "518850537390548878",
-          "onstreetname": "BETHEL AVENUE",
-          "fromstreetname": "MAIDEN LANE",
-          "tostreetname": "ST ANDREWS PLACE",
-          "borough_code": "S",
-          "work_start_date": "2026-11-17",
-          "work_end_date": "2026-12-17",
-          "purpose": "REPAIR GAS - PROTECTED"
-        }
-      },
-      {
-        "key": "41F7ADA8542EFC715E2203A41656DBB9CEACFA6CB4E33412CDC19830B907B7F7",
-        "fields": {
-          "segmentid": "24572",
-          "oft": "373490342730354130",
-          "onstreetname": "ROCKWELL PLACE",
-          "fromstreetname": "FULTON STREET",
-          "tostreetname": "LAFAYETTE AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-09-09",
-          "work_end_date": "2026-12-08",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "1E52BF3E265DDD4C61F88F0DC6F8D1427DFAF6A6ADFA6A59DC12AE5096B656B2",
-        "fields": {
-          "segmentid": "24572",
-          "oft": "373490342730354130",
-          "onstreetname": "ROCKWELL PLACE",
-          "fromstreetname": "FULTON STREET",
-          "tostreetname": "LAFAYETTE AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-09-09",
-          "work_end_date": "2026-12-08",
-          "purpose": "OCCUPANCY OF SIDEWALK AS STIPULATED"
-        }
-      },
-      {
-        "key": "06EAEA51AC055B4212B7C5015E00410F31FC1738C03CC8C899536BD4945E9957",
-        "fields": {
-          "segmentid": "24572",
-          "oft": "373490342730354130",
-          "onstreetname": "ROCKWELL PLACE",
-          "fromstreetname": "FULTON STREET",
-          "tostreetname": "LAFAYETTE AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-09-09",
-          "work_end_date": "2026-12-08",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "DF221E53AF13A749974ACDE0482F8F93E2A59C71745C87D5AF29E7FCCD8E5801",
-        "fields": {
-          "segmentid": "11582",
-          "oft": "554965521125533080",
-          "onstreetname": "WESTMINSTER COURT",
-          "fromstreetname": "CALLAN AVENUE",
-          "tostreetname": "HIGH POINT ROAD",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "508D7D8A283F25204D320F7FBCBE0C5F86475B7AB91E09290CCFFAEF3F07E8AE",
-        "fields": {
-          "segmentid": "11572",
-          "oft": "554965516010521125",
-          "onstreetname": "WESTMINSTER COURT",
-          "fromstreetname": "ANNFIELD COURT",
-          "tostreetname": "CALLAN AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "D9240ED37E64C33C5AD92A5609C5A4EB5C353F6DFB0A7A257F9F9986103B5410",
-        "fields": {
-          "segmentid": "30618",
-          "oft": "319530378130378230",
-          "onstreetname": "BERRY STREET",
-          "fromstreetname": "SOUTH 1 STREET",
-          "tostreetname": "SOUTH 2 STREET",
-          "borough_code": "B",
-          "work_start_date": "2026-11-18",
-          "work_end_date": "2026-12-17",
-          "purpose": "TRIBUTARY INSTALL - GAS - PROTECTED"
-        }
-      },
-      {
-        "key": "ADACCCF6B1D555A8A3D65D2FD6310C44F43E8F60B473CBA914409FEC55943579",
-        "fields": {
-          "segmentid": "44395",
-          "oft": "332830323230363030",
-          "onstreetname": "DITMARS STREET",
-          "fromstreetname": "BROADWAY",
-          "tostreetname": "MYRTLE AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-11-09",
-          "work_end_date": "2026-12-08",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "3D117344C4D26314908A06E40852A0F4B821E14E70D614B7993AE47A6072E0D3",
-        "fields": {
-          "segmentid": "45001",
-          "oft": "347330363030393530",
-          "onstreetname": "HARMAN STREET",
-          "fromstreetname": "MYRTLE AVENUE",
-          "tostreetname": "WILSON AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-01",
-          "work_end_date": "2026-12-08",
-          "purpose": "PLACE EQUIPMENT OTHER THAN CRANE OR SHOV"
-        }
-      },
-      {
-        "key": "9B03F31B41242DBA06E65A0F3EC5E8A9A10FCE78062A2B598EF05003947034DF",
-        "fields": {
-          "segmentid": "45001",
-          "oft": "347330363030393530",
-          "onstreetname": "HARMAN STREET",
-          "fromstreetname": "MYRTLE AVENUE",
-          "tostreetname": "WILSON AVENUE",
-          "borough_code": "B",
-          "work_start_date": "2026-12-01",
-          "work_end_date": "2026-12-08",
-          "purpose": "OCCUPANCY OF ROADWAY AS STIPULATED"
-        }
-      },
-      {
-        "key": "F4A5DE3EA2D15C111E9132B1A5A6DB1307BA861E52AADA7355E81311E71C316F",
-        "fields": {
-          "segmentid": "55564",
-          "oft": "422210422090422190",
-          "onstreetname": "135 PLACE",
-          "fromstreetname": "133 AVENUE",
-          "tostreetname": "135 AVENUE",
-          "borough_code": "Q",
-          "work_start_date": "2026-11-19",
-          "work_end_date": "2026-12-19",
-          "purpose": "REPAIR GAS - PROTECTED"
-        }
-      },
-      {
-        "key": "E3767B0C92ED11940E882F8CEF80A40C0894C00D5F8C4352564DD66DAB2856E6",
-        "fields": {
-          "segmentid": "118469",
-          "oft": "554965516010544671",
-          "onstreetname": "WESTMINSTER COURT",
-          "fromstreetname": "ANNFIELD COURT",
-          "tostreetname": "REDMOND AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "4A1F0AF9F69C7A4DC8B0BB072426382187509C379A71F58DB0D36FAC19C976B7",
-        "fields": {
-          "segmentid": "114105",
-          "oft": "516010518510554965",
-          "onstreetname": "ANNFIELD COURT",
-          "fromstreetname": "BEND",
-          "tostreetname": "WESTMINSTER COURT",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "8FA0129CD97DBE3AFE9473FE5CD667993E8FFA187BB55560FD20972B775C9323",
-        "fields": {
-          "segmentid": "114106",
-          "oft": "516010518510554965",
-          "onstreetname": "ANNFIELD COURT",
-          "fromstreetname": "BEND",
-          "tostreetname": "WESTMINSTER COURT",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "3519B69C281C7F0241F02E073E6701C6C29FD009F9EDF6DCC6B340665C32C09A",
-        "fields": {
-          "segmentid": "114107",
-          "oft": "516010518510554965",
-          "onstreetname": "ANNFIELD COURT",
-          "fromstreetname": "BEND",
-          "tostreetname": "WESTMINSTER COURT",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "182F5167A3AE11C7351B7947737D49BF9D835903D0E431D4BAE5184F9C4536B1",
-        "fields": {
-          "segmentid": "114108",
-          "oft": "516010518510554965",
-          "onstreetname": "ANNFIELD COURT",
-          "fromstreetname": "BEND",
-          "tostreetname": "WESTMINSTER COURT",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      },
-      {
-        "key": "520C6FFF1FBCE84B0540E7A0C91A4C8FD5962B775E1E1E219957DFED893B0C48",
-        "fields": {
-          "segmentid": "118468",
-          "oft": "554965516010544671",
-          "onstreetname": "WESTMINSTER COURT",
-          "fromstreetname": "ANNFIELD COURT",
-          "tostreetname": "REDMOND AVENUE",
-          "borough_code": "S",
-          "work_start_date": "2026-09-20",
-          "work_end_date": "2026-12-19",
-          "purpose": "MAJOR INSTALLATIONS - GAS-PROTECTED"
-        }
-      }
-    ],
+    "missing": [],
     "unchanged_keys": [
+      "E58C402943E250F197DD3AAC7EF748AC431FAA0602D258E7882152052D27BFEF",
       "44780E8FCBE7A72400267E1A5D0DCCAF863611755319693F93C88102E7EBBAC4",
       "B4E849BA207A5BC5443AFFBD497AAEF7695990840BD9B721AD3764EAECE115C9",
       "8A46239ED5CE38822C878C20B93E5A520A61ADED3A08CA392E4DB7A3BEB08A76",
@@ -1134,6 +70,7 @@
       "68FC5255AF8A362163B7F74EED92F2AA2A3B4B2CDC9B0EEA1F38DD9CE7CAD7FE",
       "EF33641D5EE0B3408932BFDBA51A46630AF489E990F666D1A80A297C4734700E",
       "BFAA37FF98DCC4B2B1F9A0DBCF937FB0C0F98840D7ACD12B25EAE3CA8468ACF7",
+      "864603DB3AA5BB21932D041F0FC734BA85E90C57EBD27624728B2D656C87508E",
       "E0F67E9023ABA7A5FABB68C5A3B34D802BB31AC15E850BF20DAA42D2E911D397",
       "A0ED39994B97A31425ED9A108B3BD0D67F528FC0C80DA5FF8C1ABFAFB01C129F",
       "62D1D8244EA2B8CCB80E7DB48FD7BF3A842F5B785484ED90123AE08D1909363E",
@@ -1157,6 +94,7 @@
       "81FF8056448A6A4570A231C88C22AF079C931246471CC2ABBB9C52A0FFCA4DFC",
       "789BEA7DAD785663A00E65855FB21B388CE0948FFF2EE64582D2B9F614EA2844",
       "72A6ABC8891812C76B813D24D4C1762F5CFBEED52128FD3EFBEEE8FA2F0F03D9",
+      "48666CF13AA819315F5249B63B72D5F3E846E6DB741DBA375E5A19F93412DB01",
       "B110A07E6144CCF7A0746A387F9FE83DB8EAD15993E1C9D7A0A91555C51D2EFB",
       "3F104BB0A76D1A1CF771AA526DD1F6DE5C16D111F810FBB9B203A25326444254",
       "DB91413B89EBC255A6067B9C00D9C941B0D899FBBD218B2880442A3172FA03FB",
@@ -1187,6 +125,7 @@
       "0B4CCE6A9584549F847DD91BFBB2F9A0ECE5A53C9C71BF657B1EA073EA05CA4E",
       "979A436E8BA6177EC7CE1AAB5FAA1A26B857AC2EAF3450C80198202ECC5D496A",
       "128F8B4035891A774E83ADDFC9CB1DD41CEFA926C2D46E233DF79D49BA293B52",
+      "4F1A624CB92BDD3BAE0B2371391B8008C0944CB103E5338F8F7CC46F9741D251",
       "6AE3D956A7765E09288B37DF59A43190D290185C878EF7B92CCB4C04F94DCAC7",
       "A1998E554DA891668CACA9DAF2C9FC18BC83E0481B036DB4B55A4F87327E94BC",
       "B8656E95E4A3E4CA127D23FBD269B05D28C92A00139C64C7DDD6B263240F99C4",
@@ -1285,16 +224,22 @@
       "03528C046F6555A7C6DF0F2014EF8BD859334D25FACEF9F3E8C9D2892BFCFFEE",
       "5EA0A4B0CEBA6FE1541ED1C8953964D135E423CCCEA7B0D7D9018617856E1C8D",
       "7BCD7D88B1BBEF2A65508FFFB465C46116DBB29FBAEF220E8FB939058CE86B4F",
+      "EBFFBD0E271128B07A11A60BC496BF0030B6EF7C16FAA59644CB2187228B5D1D",
       "88106FC180DC6F6C30601A3FC74139D6D6FA7D7167D381B30B63DCE47E028CED",
       "AF4C10B636972EF949CF6FCEE581F9FF866070AF8D5412D375137D872485ADCC",
       "3B75253BC2C34ECC249ABDF6A3EAE0CBC464317FDAFFB887904C737D5625290A",
       "5D62E62D4BFFD8AD8CF97798F4F469C466006310D0BFFAEF87CE4EAFE37564A1",
       "A2142271C34D3424CB92831974D0ED4ED35671E9FF70B76500CC44FDCE52C52B",
+      "A83B9B79205870461BB010AF70ACA3AE24A721BEDE6CF063E3D944029F0E8F2C",
       "8BBC9199FED275D448955DA81D29600DFB8B5132D1AF6425A11692AAC1817AE3",
       "256C4E39DDC1FC04C9B3221B26EE8BF8E1C81B2C1FAC12DC0964EC8BE2BAE5BE",
       "D13208B3AE74565E83FE7CF355C78A5DF84515B9CE55E435DD1E34A6F10869D7",
+      "6602A29C12A86556654CBAE4F378D460ABFCCF7453F3672A35C981DF10D7D4B8",
+      "72CF87116D327BB9FD12E11C5C1374CBA9EBB2729EE9FCC8282CB94E55440CFC",
       "5B2C1D10E2B1938F466DA744533729E649792809420F1936994F2435C1B9FFBB",
       "85007165B1B03D9985CFCE056C555B9045646629D9C2B67083B8D62A96B1EB8B",
+      "9C24D7D0337D5E19C4AA61B5948E6FE797E82104925917E784E5F40CE3FC8CA2",
+      "00D3A7C02B36D95187E8646AA5A6DC41BAF5EC0C11D317C2DF5A34F607F18315",
       "1FF5068C71A14AE16D87FAADC043D491B5F2EC8BCD15B8A2677F392CC3199942",
       "404675714802F58DDBE89D7E000D6A1D5142636457F3536B7B57FBA589B06879",
       "A606EC25A0D527215B5288EF75463FC3A74902B9D4E7E93E0129351876A20355",
@@ -1375,6 +320,8 @@
       "84846C6DAA0FC7C15B38DDDE82D23CCEF33CB04667DFDB79BD4B5A0B9ADB3DA7",
       "78800B32F9EFC4AA2F8491080E44EF5A573066ADEC878767BE8F3BAB995C645B",
       "EA76CB58CD1EFED4D3BA19DFAD792FDF402246BE0E0AD1830897F43BC2838CFF",
+      "30ABF4C35EC8CFB35E483F59875D0A908D759C74505A7D434DD1760684ED636C",
+      "A57E11E2DE2A6FDD39E528BD0ED5C8BC0E2B1AAC9D21452A6D1C8650B9414B0C",
       "C50DDDC663B114092D7E25109ABA80D8E4619016D63C84F9EC3A6CC04C0654AF",
       "4FA56CEAA982E3DAE1ECDF85C9B1A8301767CC7081470D5CA6DB9B7CD447286E",
       "E89D8268DCF5FF01E25A2600FF30B83005118C71E08F52D0ADD5979BB4FCA360",
@@ -1565,7 +512,10 @@
       "25393775A7EA971109B893CA67953FE3401CAB24EC8980A727B35CD714A3C741",
       "361D7E524D0EAE0D0271D32A6C7BB17DA441CB1FFF2CE32001295030BDAAA82C",
       "54538F1F7653F53A372EE6BBCD236EF10037FA4EA37295B28C667A7E69BA8023",
+      "28070503507D918A17F339455D26771650FE32D5306042503591063E9C5391E4",
+      "ECA36ED4FA3D9BDD4DC192F94738BA19AABB4F909039374047D92B6097181F89",
       "AA957EB7A48355634A2F7E57482C9457E9EE3D0B93E6BC6B0DE4A6257B491EB9",
+      "B0EDE4D768E3D244DEEDA33AE793F6AE54E29F4A62CE9483ED64A8BA864D675E",
       "A53D61A15B26C5003BDDC91C73A7E61A5E96EAC734CA80F14128E3187DD472A0",
       "24791D835F733D3C7D7B50B87A37EDAFBF82B4FE3478F009D83F185EA1720084",
       "126CAFEBEF7359D7952EE88F6EBB1BE4694C700928AE592E8641A403C103BEA2",
@@ -1593,6 +543,8 @@
       "8A16E4F7C264725C81067E2BA2FDB11EB59B2C61864E81E855B236734984A392",
       "6D25EB28900F554E3C47C6D2352F8A7CCD481FA7A2CEAC6CA402639C4B2C279D",
       "A4709503FA30511E11900458E032851C4D7E29EF1F4034E847A66A358CC9F98A",
+      "F19EA9F7823B223B84D7BACCCA38E9D9D411B2F2AA2D491F216D3A44FF46DF70",
+      "622FAAD753BF8745E61F7F5368D3DFA9F4E886700C55C7A301B38BE3EF9B6AAA",
       "7442F54FC4B9C1123F6A40EBCAB1E85A92A529DC46AF1FE4396A6E4178C83E6E",
       "373B3BBC90C1A030429C484285A936F0C82ABA9B51F77EFE6F8DD553D47A0CA8",
       "B389EF4B1C0C98804B11798F21DA82B607D9FB20E3DEAE6DEDA4A8B296442AAA",
@@ -1608,6 +560,7 @@
       "DBDA568B82D873EF22259FE7C3CA120990323012642959B61443D02072AA172B",
       "32999B2A00A8B8AA9A7BF018D51492B6052B916B3579B32CAE0BD6A4BAC5BF30",
       "340F9D743B51F62A8405167EC414747824CA946051A5CEB01F4571526429F5B4",
+      "97D4B1EB1087A9909046542A71E80EE68CFE6370475DB4CF4B7D4B3B55F8FA2C",
       "4F030185E1C4D587A4FED980663EFE577881A74C89A83D5C0001FFE58CCB252B",
       "370765DB804A836C773C8B951260B42B007E0792B79B26DA4976AA739D7CC987",
       "19128FAEC074077A7BFDF5008CE5A2D9E4453668E754AC2A599EC87C779501C5",
@@ -1625,6 +578,9 @@
       "B5407D1D37BF65377E074326F7A8F4A10BADE711BC2D0E97A29581A5CB03912D",
       "6126D995629EC17CCCF22B1420DF77E11E57E00FCEC5EE5DE5E8E0BB7C2C7885",
       "4F3C2A67CB3B971E295CDB5D22F308BABCF3592ED4A28BA990EDEA813DA7612D",
+      "2413888BF62C6B498AC48810773C0B632E5BA5CFABCC490A5D09302874EF420E",
+      "D5187CEDAF4DA8628FC5A31111D7B31C64E259E2734BD098BC0BB1FD16FC3CA4",
+      "E2AE3448C7ADFA7E14BB5940B700CC5D9A00B4EFA919F66F1A94B7C2AA27515A",
       "B525FCE016573AC88246BF6DFE4B020FF18B7A96E8C0D9D2F1E11B73AD49E840",
       "2E4DE8CAE5F337E21C1F13F46E641CDA96909D4FE00BA2AC76FBFF7E2C1A962C",
       "FA9835BCA20D6940E8C2CB891CE43A07C805234950FC2A5EB1BD5EA6F5691014",
@@ -1754,6 +710,8 @@
       "E73E137E01A77A949EB88BF7D12EDA33E0399EBD4F3D041C77492553F76587E3",
       "9EF135DD86E22E34397828CB416101A944A94635FB87B121A6FB88882FB3B4FD",
       "CCA7ED6B9EA8F8D8589B22F08E02E0E32D93A1740C52C7156D849199D0B87FC9",
+      "7BD35A4785913FC2A0EBF7A81A6B1FB2E1BAE5781BF34A5D85D859732C5808C8",
+      "4F4A2260B5F64F72494330E65C663FEC75F10F25A568F559B987B28895C5FDDB",
       "978F49E465F46B32F74B8B996161FDB59A5BF729B12BA3215A50F6434B524AFD",
       "657ABA27FAF6176F9FB4C15414DFE4B211DFD22997DB07CB03132D7AC3A62584",
       "B3FE345E0249AA79B1FDB0CF03DC21CC6021ECE1BCA2E14EADE8066F1C4ECA0A",
@@ -1859,6 +817,7 @@
       "B9EC60A57D8AFC669F0EDA64F86DBC86552334750B04E6E0DE05399B4C0E4AA0",
       "76D78608E75C47FDCB060D2889E94FD593151F79FA27930C2E0FE305AA954AB3",
       "FBD0C435766D2B0088C8D8464CC288F7FDE542FC57D38D31AA319321535C964D",
+      "F2AEBF6CCB69070AB0E123E3B60B734D0346B920AD42B760AC553717B5B4F190",
       "7686A10A573AB8A8F9E561D666FDDB4DEF751E2758756AA45B6068F586166724",
       "19A7B73F700594BC424897DB839C8A0A4DD327B21964417DE7D6EFC16DCD52E8",
       "05CA4EBE659C87A2D271FCF88A7D27EF114EDA89E4EE519F7FCFA3D8B9D2E3DA",
@@ -1948,6 +907,10 @@
       "4AEC65A4859EA2A7B8D7B438B4BF686A2C314D0ABC2B9502F3F3F22B008F2F0C",
       "99E855E0FA4D1D4EA7A23DE483D32BF0DBA4A0B44D1292CB31E2591D889D5B7A",
       "EBF451BB55FE6C02D4FA13706DF5541B46310051EE72D64E2E70AC95D0E78FC0",
+      "81401E19E5587C8320B52B274BA7A26FB7629DAF1CF7E0EB56E9EED671EE8546",
+      "28A14DE3FF308C5244F349F5EE7495280BC28897472F55B45DFFD2FF1E1883D5",
+      "5B5C3EDF10F0910F7AD15E7148FD216AA19DF9850A026902E86767B3FFA5D21E",
+      "ECB4422B0A352F671D7F13E3CDE9C1E0673471CC0A015C580A9E9558EE037A7A",
       "3C048CCBE335ABCEA2D50466D837A755E1F31ACDCD00C974C927E851E2AB4C32",
       "30307632E9DA6F49C49365BA2BC6279A4FA493928EAB1C426ED16F5E16A29F83",
       "B97A247E92AC9EA30573F4BBFE607C5BEE83B4F3C8714C06E9E98DCF963C4D30",
@@ -2007,6 +970,10 @@
       "3D73A6530535783B42C1C8B6002C6BADDA173A18D4881C245F21A536CE0D6051",
       "9BA6B3FBCDC7B62666354B35FAD1525CFE702376F493E0C447F8CBF269457FB7",
       "8CDC6BBA3722ADF5363617BB4D2A66CF87AA848D7FA2B8FA278F7185CF0BC5AC",
+      "BA5A71F1CFB73C1C907BA27722B8A110DDECCCD3B2647D05B89745D8BAD80EE6",
+      "45B565581C34DBB80BF51D13565174E6C86458C7F21BB610D189E4C41706061F",
+      "EFD1EE694FC1CC4A0806CFFE48790396F47269113746645F57C76F2156469B82",
+      "29C60709BD3AE68050B137C6A41B4530CE95A112D00533A831507C3A368CBF31",
       "EAA9BBBB76AF44B2962E111A7453AE9EE8D569568745120A446A27F2558D7AFA",
       "BB4B9FD928EE2623D491837EE35BE9D92522C2B83DD532A1367E32FAD340B0FC",
       "2C96083E110F2DA6F53A000A8A90BCFAD2D6B6130001DE7BA6972D1CC6133A98",
@@ -2059,6 +1026,7 @@
       "A97AA5F942968DD80DFC9B9ED9C3862D32050AD4A0167517FC93B00E68E64FA1",
       "25C954D2FEA3C220D9E677E8D34313007F5A37A633A817130C1EF844B7DBFA3D",
       "DD9D25D9984621CD053537CFA11AEAD707210BD4E207624D1FFD28A66E71BEB5",
+      "C8DE352B13C50BD4BB70D4B9B67F5A1C4441544B5F66751BECFCEA1176E898DE",
       "5F9B5512E43EF770A9FDEE139EBE629AC58228413EBD06E71BE5AFBB3B5BD312",
       "84F3BC12AE02E53B935456530B85E730676239352AA27D1909130B590C9E1067",
       "0D7DB75B16D78465D14619B8D8FE88B40574311ABAB5CC36F2F67F4938C095A0",
@@ -2081,6 +1049,7 @@
       "8430F83712944693E12CA3416AC93BBC0D3C4AA43715B687A43EC11FDC27C655",
       "D5190ADB14DD8809B4CE06913440229788B23FC93A7119E9FAB98628E441C21B",
       "E74F606B97027524F62B9E74A70E603A24AD24B8BA6609A2BC713A71C622287E",
+      "32FA3B088905402690FD1942868B03C4A76B9F2A6FE6DCFEDD9F2C75AFF00066",
       "AEBE497CD8B8AE796F1BAA9FAEAA10F174B51CA9A0885E2DF8F03A04A33A6415",
       "72B21473F9F9D6CDEF8F69F620E3FFDBCE6236AE02F8EE31562EA795F132F493",
       "85CBF129F96393C1DED13B92F999BF84973E8FB63FA0EF26807937701795529B",
@@ -2100,6 +1069,7 @@
       "46D7B582A3E5A0556C1F78F6B21C1BD1BC77B90681A4F7032E34245B0E1F5035",
       "81D5018371B9920655DDFD3948E2523244AEE414FD351A37EF9AE6AE0EBBAB34",
       "ECF09B40BD8F0CF701685439F123D1C6E9E6BEB15351A47131D98B26A66DC11F",
+      "FDE875584C2C819C067B2314CD4D6B9F3ECA08145A7FF04F4B44E11DF01CA0BB",
       "AFF8B2F83938CDAB247DD9AFE00ED41663BC1EBCE2CAED45BC8F687E7C857EDF",
       "3EE4942086BFD04D8009A88CC0850F151FE39482B60F3110554A80C5FD4F3252",
       "8D19ACF4F27FBA408A63A4F858D44366EBAF41A7794E626B9EF76247B7EE39C8",
@@ -2133,6 +1103,8 @@
       "46F9961161699F225D4A3F7F7D1228DBFA4FACF805DDBF83583A0920F528BEBB",
       "D2935025185D55811368EA71248791CAD06AAF198B505DF4D128E876634A0DA4",
       "6589D9416DF644A81539D162FC81B05A8C37F395F3FAE54A59BE9E78A7A5B787",
+      "18A05522C886A36090FFF5A07E6885323AE7EC75D787B2C3DC3B43EB991F2879",
+      "00E2B215562F20544F0E0F1D61A71F809AEB33C8FE332081EED35672FD6AD2FE",
       "CAA0E315C39CBBE77A04D50E6C9C539918FBD6E58928ABF83F0DFFBC5C99F42D",
       "E0A8A22212C10EDDC0CB55A05704A781E92A86D3FFEDFEBBA0AC806F153B2AC9",
       "D17201AF7D614C2C6C78CBD0444C969DB22628C4F662D3E16EDF3A7CE38C9E50",
@@ -2141,10 +1113,12 @@
       "1C12D742D54F79780E24EAAD0B6EB2CBA66BA2FB14C62A37EA51DE5423EBFA48",
       "6D4D65C82D91C337AD88AD99C5294AF02E97DCCCA18E0A371F644311E66DB463",
       "72A967A497E2E5B495A354DEA18B9F11E5F3BEB8071B1803EA55B5C32992D63C",
+      "734DF9DA0D73D741F3B665C7CAB1EA5C1E1BCF3C586A9AAFF2D3F96CCA625C08",
       "4CB136D8F5C34EC0D41A028BCBA49FFBB88D0096FD87522347F7E5B3BA6B79C0",
       "0541048D7545B3F079BA62145A0E9160F23D54CAFC3746CFC3B72D5D61926D0D",
       "A2D1091489C39287DAD94CEF10FC74D566EA9EDA078AD017D1BD1891DA9706E8",
       "E3BF9D511C4B4AE4FC0F98B01407AFB75F44AAD3B91C8CF8A3FF06AB8BA4BB7E",
+      "B5AF7C56FF2629204F3D7A036D4C65E35EAD8826B6D755674AF4D49FB861CBF9",
       "A4F392EAA82418295C59583C3D964DB510BBB024EFDD6498815B375A2B7CCF77",
       "FAFF2E58D71E934F0A5C1D6BE83A2CD73E53E78E26C655A8AB61FEB44C64D490",
       "296C186E30C673016F228E2D2A555A0A4AB374EDE78F383B94C2E7E8970297B3",
@@ -2220,11 +1194,17 @@
       "6D53C4343428048984A88FFB5F420909E166A7CDB67877A7E809C0EBC4FA9AA0",
       "D859ED1626FA2245A96BE5335FEE58002EFEBBBACAA6BA4D2795F2EBA9EE3BF6",
       "7FBC267E33219ADFDB1A53ECFA5D46A476816B119E456979F41F82601DB44F4D",
+      "F88F2B58CFC0A98A1B9563F939CABA7597A5424B4B67BE9FDB6BBBFF4CE7A0AA",
       "D95D2437F4FFD64A154F08CC38A69200BE8BC447AE2B0F59E5C65D7A21921EBB",
       "94203A32E21B38CCC382A8CE05173F52FDB81B8563F22550E30769ADC92349A1",
+      "E3775D15CF496F4173E7FD7CFBE24A43AEC8203F1F5416A6BC489D442853A873",
+      "A7204B32749D6B67C556DFEA9C7F5F30740E7A75E3897968733331AE152C61E3",
       "40695426833327A4401671419470B6EBE3F5680C77B421613648E1A9E6370379",
+      "8D077C54D495B3BA70FD9A597A680CB8270F90C32DA5F304F04944708B467953",
       "678820E552C84E615A3E09651E23AEE43FE62D4EB882D82222FB3DE05F431C0F",
       "FBD134E34204CDEDCEA48169E68F1AA1DD4FC73E22C49C47F4477927E62A0CF7",
+      "44D60C9E9A7ED8F6AFAC45E3474ACA9F025966791441B529A23B1E0B2749A46D",
+      "EE9807CA77284DE3C7207E03186AF4D13E1AED266D0E50FC5820038A57CE6957",
       "E7FF850626F4FBE4CE73CE2A3E7E5737923A00AD43FC95AB8300B4F866D81394",
       "496B6CC430FC82D86D551F03A7C64D485377417882B5452BF31960D42140C1FF",
       "53FAE00B3DAE880CD2645A9D7362949F8A658F6589247F8912AE880601F3B66D",
@@ -2284,7 +1264,9 @@
       "EEA79F1C5C92CBD393A20B3042B238F45D6A909C1937C8FA4BD27DAE4B70CB01",
       "9B33A39EF61110405AA8912BD6C83D784225E78856BA6604D5835B6C21FFCCB6",
       "FDC114120EBC8D5AC6FB6A919F66B69570586E8ED37ECD69424FA96D0B0BB31F",
+      "A6C4B90E5CE3FD68956DC21092042AF678F1349EC9D579E501DB530004B654B7",
       "36D1A49CD93A65CB2E11A646502B2EC725486839FE2DA3E5D6E900956A6EEB44",
+      "FEF9DED60BF0BC31A28DFD5FC82F2E6271454CABC6843EDC0F35988ECE7A51D8",
       "689E937BF34C2E088B5EBAAF3387EFE966579174F42AB802C84E9AABD418935C",
       "4EA9B5F3242B6CB493843C0ED15E9B2FEA6C5D9EA6378C7D79C7A22E3042EECA",
       "438C5E0CBB286464B7135EFB68D3CE40617664E3C043E96463A47B7EFCBC79CE",
@@ -2369,6 +1351,7 @@
       "2CA33D2225C06516819E360CB5D080F2BECDAF8BA5CA00095E66A1740FBC9C6F",
       "D93031D4B25BAC99227FDBDA0B1448DD5539C0758C1AA57CD505541294A9BB3E",
       "B905B93B9743A19E1EB9B0DD151CB7A3032642F27C4C95E3E8082A78F7CFB686",
+      "589E87ADD6B69B5605C3A1E50CB8D5A50010C9C6F850AA4FC88B56E6A6B62AA4",
       "926F6199C9773CF596D58A7DBB488B06AD4FB5FE75C064FBC66A5BD485FAA14E",
       "93A4136E20599BCC6CA73ED5491F7E6B0E545D57C704B0453F54A1B72D1AFB37",
       "FEFE170A840364822252E23E3F7C9792AE6677B5DDCA4F4C56BC92A0DB498CBA",
@@ -2465,7 +1448,9 @@
       "A46E84C1DA1A7333F956FB8A8D807EBFE248BFA51C916FDA275799E48758E05D",
       "7AF61054108F0A688575E54D0758444C383BEFE7887D429B9B12AA0FECC1C1CF",
       "B6BD0E539BB6B438CACCA8BA039F47A35BE7EA544717FA1CA3CDA0C56553156D",
+      "906355E799B83FBE3700CAA016CD73A46F54E835DC7076730DC035E57BC29254",
       "FE701993AEED26EF30B6254DBF8DC89E1653AE2944968EA761297EBD00A060C0",
+      "88CDB0A85EF5B27C256099FE6BBBE137878662C7735FE288741F78BA893A8F2D",
       "5E45567A22BBB5D162B34379938ABD9E7AC09CB4B07DF6A169B89109DC83BF36",
       "F763F038E1E582ECC5C5BAA363826AC7F6CD6A7155E0B576DBC5187C436446AA",
       "9D1E3F1885B2DFA077318EFFC6B6578687FE134FC98E2CD9B5B53D60DF867BA1",
@@ -2711,6 +1696,9 @@
       "F28E24E48B2DABBB0E10094BB1F8C3DFDF4803007CC8AAED5F7FB73C6AAE386E",
       "0135A575B80F79D97B3B90F9A358F1F70F505289B3EB5B64ECF0F05DE1106D96",
       "6DA72EDE203A42471C23A7E8425B9A12EAAE7EB0A2EC88C608A59EC3A8E8302C",
+      "398188C64056158C1ED6930587201E6482236A7912E705015B194657B1627164",
+      "0C04D9134B965A1BCF444C12449BE75154957FC301A056FABD776E1C6535DD06",
+      "430FD031105E77B89ED8B600276468F9E49E4FD0FFEDEA8EC2C4AA7A429A062A",
       "2B47F232583E4CCC4464F8E764E48C74852374CDE3891B08492A6010EEA7DADA",
       "65CACB514BC5E8C9183BFE8075F6DE82ECC7965AE5D0C5EBF9FC5AEF01E7145F",
       "17D112245745614DE6A212C59BE65F2179FEED6FE68386F9C3F30B45A71CB718",
@@ -2888,6 +1876,10 @@
       "702751DE3C0F597B5D7865673F96692F7065F800CDA051CDB9B718268BA32BEF",
       "5FF88B1314B9A947E749416F3448109CC703C6667532D34618717A5465C35A72",
       "62EA2AD2AE90C2C07ECF8A59B9DE7340B054F18919F83C5BA59CD2365F919898",
+      "1999C71B9329F9EB5537E9ED17250B1B06A4D93BA6401EC66A3ACC4F4BBAC586",
+      "9C41B9A61160E94B6A037A0BBE2254A1CAE0BB3851B1A1B0984F8C160DB84C88",
+      "E83773A4D69D48222D18D2A3BDE994A0D9DB7F88FDA802F2F0A0DE8DF85E1AB4",
+      "2F4D49B7970206038626372EA64790A450E1376B9AAE169F140D7D3FA8B93E97",
       "9697B45DAC5C6ED6D502E238ADB7A81AE4F6779EAEE227B7468B1D20972F1520",
       "E0EE52CBFF8C62F539B097296EA894601FBA3A32A3E6170C03B6422B13641A43",
       "197BCFCE9E9433582F83DA70C4D43EDB0F5B61192B1B9F63253C8ED55A58D300",
