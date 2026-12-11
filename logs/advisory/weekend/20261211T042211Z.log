@@ -1,0 +1,4 @@
+2026-12-11 04:22:11,795 INFO nyc_road_closure_monitor.advisory: advisory[weekend] run 20261211T042211Z start
+2026-12-11 04:22:11,855 INFO src.snapshot: dataset unchanged since 20261208T222137Z; no new snapshot written
+2026-12-11 04:22:11,857 INFO src.report: report written: data/advisory/weekend/reports/20261211T042211Z.report.json
+2026-12-11 04:22:11,857 INFO nyc_road_closure_monitor.advisory: advisory[weekend] run 20261211T042211Z success: period 2026-12-11..2026-12-13, {'closure': 151, 'event': 1}, diff {'added': 0, 'modified': 0, 'unchanged': 152, 'missing': 0}
