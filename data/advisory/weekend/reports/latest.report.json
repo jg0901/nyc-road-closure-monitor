@@ -1,5 +1,5 @@
 {
-  "run_id": "20261211T042211Z",
+  "run_id": "20261212T040853Z",
   "status": "success",
   "error": null,
   "warnings": [
@@ -10,24 +10,24 @@
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
     "dataset_name": "NYC DOT Weekend Traffic Advisory",
     "source_rows_updated_at_utc": null,
-    "fetched_at_utc": "2026-12-11T04:22:11Z",
+    "fetched_at_utc": "2026-12-12T04:08:54Z",
     "pages": 1
   },
   "counts": {
-    "rows_fetched": 152,
-    "rows_normalized": 152,
+    "rows_fetched": 158,
+    "rows_normalized": 158,
     "diff": {
-      "added": 0,
+      "added": 7,
       "modified": 0,
-      "unchanged": 152,
-      "missing": 0
+      "unchanged": 151,
+      "missing": 1
     }
   },
   "quality": {
-    "row_count": 152,
+    "row_count": 158,
     "ok": false,
     "by_kind": {
-      "closure": 151,
+      "closure": 157,
       "event": 1
     },
     "sections": 5,
@@ -43,28 +43,149 @@
   },
   "field_change_counts": {},
   "snapshot": {
-    "run_id": "20261211T042211Z",
+    "run_id": "20261212T040853Z",
     "status": "success",
-    "snapshot_written": false,
-    "deduplicated_to": "20261208T222137Z",
-    "snapshot_hash": "ff2d20cb0bf00cfb995604b17919c28bb213efa69be82e3db5a69c6da5549a1b",
-    "row_count": 152,
-    "fetched_at_utc": "2026-12-11T04:22:11Z",
-    "raw_path": "data/advisory/weekend/raw/20261211T042211Z.advisory.html.gz"
+    "snapshot_written": true,
+    "snapshot_hash": "927f3d560ae591d0dca824d7c85a66c0a5e299c8f3ef5848cb7bb616a0285315",
+    "row_count": 158,
+    "fetched_at_utc": "2026-12-12T04:08:54Z",
+    "raw_path": "data/advisory/weekend/raw/20261212T040853Z.advisory.html.gz"
   },
   "compared_to_run_id": "20261208T222137Z",
-  "log_path": "logs/advisory/weekend/20261211T042211Z.log",
+  "log_path": "logs/advisory/weekend/20261212T040853Z.log",
   "diff": {
     "counts": {
-      "added": 0,
+      "added": 7,
       "modified": 0,
-      "unchanged": 152,
-      "missing": 0
+      "unchanged": 151,
+      "missing": 1
     },
     "field_change_counts": {},
-    "added": [],
+    "added": [
+      {
+        "key": "dbdcd4cb18ce0967",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 108th Street between 1st Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 31, 2026 for secant pile installation for 106th Street Station."
+        }
+      },
+      {
+        "key": "ab420095ec88a255",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 109th Street between 1st Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 31, 2026 for secant pile installation for 106th Street Station."
+        }
+      },
+      {
+        "key": "dd39724e3ce52058",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 109th Street between 2nd Avenue and 3rd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 31, 2026 for secant pile installation for 106th Street Station."
+        }
+      },
+      {
+        "key": "a25dd372b5c503f2",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 109th Street between 3rd Avenue and Lexington Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday to facilitate crane operation."
+        }
+      },
+      {
+        "key": "2b6869bf736a5c3a",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 110th Street between 1st Avenue and 2nd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 31, 2026 for secant pile installation for 106th Street Station."
+        }
+      },
+      {
+        "key": "0bedf6b03141bab3",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 110th Street between 2nd Avenue and 3rd Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 9am to 4pm Friday through December 31, 2026 for secant pile installation for 106th Street Station."
+        }
+      },
+      {
+        "key": "e02dd32083cba017",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brookln",
+          "category": null,
+          "name": "New Utrecht Avenue between 9th Avenue and 39th Street",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 1am Sunday to 1am Monday through December 14, 2026 for concrete operations."
+        }
+      }
+    ],
     "modified": [],
-    "missing": [],
+    "missing": [
+      {
+        "key": "48b83e0e74435895",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": null,
+          "name": "East 108th Street between 3rd Avenue and Lexington Avenue",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday, and 9am to 6pm Sunday to facilitate crane operation."
+        }
+      }
+    ],
     "unchanged_keys": [
       "9b9bee905dbded6f",
       "d28fa47c5cbb4e83",
@@ -97,7 +218,6 @@
       "e03949bc3f8cd2e4",
       "60033ae9e9ba83eb",
       "d1564fc6214fac3f",
-      "48b83e0e74435895",
       "d355b55126b3793f",
       "fdfb9cf6a93ec27f",
       "ed41fa43d54a3949",

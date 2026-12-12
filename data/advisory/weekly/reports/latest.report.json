@@ -1,5 +1,5 @@
 {
-  "run_id": "20261211T042211Z",
+  "run_id": "20261212T040853Z",
   "status": "success",
   "error": null,
   "warnings": [],
@@ -8,28 +8,28 @@
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/weektraf.shtml",
     "dataset_name": "NYC DOT Weekly Traffic Advisory",
     "source_rows_updated_at_utc": null,
-    "fetched_at_utc": "2026-12-11T04:22:11Z",
+    "fetched_at_utc": "2026-12-12T04:08:54Z",
     "pages": 1
   },
   "counts": {
-    "rows_fetched": 21,
-    "rows_normalized": 21,
+    "rows_fetched": 25,
+    "rows_normalized": 25,
     "diff": {
-      "added": 0,
-      "modified": 0,
-      "unchanged": 21,
-      "missing": 0
+      "added": 7,
+      "modified": 10,
+      "unchanged": 8,
+      "missing": 3
     }
   },
   "quality": {
-    "row_count": 21,
+    "row_count": 25,
     "ok": true,
     "by_kind": {
-      "closure": 19,
-      "event": 2
+      "closure": 24,
+      "event": 1
     },
-    "sections": 7,
-    "updated_flagged": 4,
+    "sections": 9,
+    "updated_flagged": 9,
     "duplicate_key_count": 0,
     "null_key_rows": 0,
     "missing_required": {},
@@ -37,50 +37,324 @@
     "absent_fields": [],
     "parse_warnings": []
   },
-  "field_change_counts": {},
+  "field_change_counts": {
+    "description": 6,
+    "updated": 8
+  },
   "snapshot": {
-    "run_id": "20261211T042211Z",
+    "run_id": "20261212T040853Z",
     "status": "success",
-    "snapshot_written": false,
-    "deduplicated_to": "20261204T194235Z",
-    "snapshot_hash": "bb2e44e2fb933dd3aa761360c711c28c57eba8e4f3f587988caa2ec7cd4d07de",
-    "row_count": 21,
-    "fetched_at_utc": "2026-12-11T04:22:11Z",
-    "raw_path": "data/advisory/weekly/raw/20261211T042211Z.advisory.html.gz"
+    "snapshot_written": true,
+    "snapshot_hash": "913321151f0dcfde95971a6131f52827feebb7fcd7779bc493773f4459d9c21d",
+    "row_count": 25,
+    "fetched_at_utc": "2026-12-12T04:08:54Z",
+    "raw_path": "data/advisory/weekly/raw/20261212T040853Z.advisory.html.gz"
   },
   "compared_to_run_id": "20261204T194235Z",
-  "log_path": "logs/advisory/weekly/20261211T042211Z.log",
+  "log_path": "logs/advisory/weekly/20261212T040853Z.log",
   "diff": {
     "counts": {
-      "added": 0,
-      "modified": 0,
-      "unchanged": 21,
-      "missing": 0
+      "added": 7,
+      "modified": 10,
+      "unchanged": 8,
+      "missing": 3
     },
-    "field_change_counts": {},
-    "added": [],
-    "modified": [],
-    "missing": [],
+    "field_change_counts": {
+      "description": 6,
+      "updated": 8
+    },
+    "added": [
+      {
+        "key": "bb3cd25183ff7953",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "East River Bridge Crossings",
+          "section_id": "east",
+          "category": null,
+          "name": "Manhattan Bridge",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Tuesday December 15th, 2026, the lower roadway will be fully closed from 11pm to 5am the following morning. All vehicular traffic must use the Upper Roadway. This closure is for the continued maintenance work on the Manhattan work. As permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "f68747e777a8e308",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "East River Bridge Crossings",
+          "section_id": "east",
+          "category": null,
+          "name": "Williamsburg Bridge",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "Single lane will be closed on the Inner and Outer roadways on Friday December 11th, 2026, and Saturday December 12th, 2026, from midnight to 5am. Theses closures are necessary for the continued maintenance and rehabilitation of the Williamsburg Bridge with rolling single lane closures, as permitted by NYCDOT."
+        }
+      },
+      {
+        "key": "89f1a6181797dbdd",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Harlem River Bridge Crossings",
+          "section_id": "harlem",
+          "category": null,
+          "name": "University Heights Bridge (207th Street Bridge)",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Tuesday December 15th, 2026 to Friday February 26, 2027, two lanes in either direction will be closed from 1am to 5am to perform various repairs to traffic signals and other bridge components."
+        }
+      },
+      {
+        "key": "2dfbeab6dce49f95",
+        "fields": {
+          "page": "weekly",
+          "kind": "event",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": "Festivals, Parades and Events",
+          "name": "5th Avenue Holiday Open Streets 2026",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "The following streets will be closed Sunday December 13th, 2026, 5th Avenue Holiday Open Streets 2026 event at the Discretion of the NYPD in Manhattan"
+        }
+      },
+      {
+        "key": "d3d7d42c12212639",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": "Festivals, Parades and Events",
+          "name": "Location(s)",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "5th Avenue between 57th Street and 47th Street"
+        }
+      },
+      {
+        "key": "09ea9540d5788dc0",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Boston Road Bridge over Hutchinson River",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "Starting Monday December 14th, 2026, crews will install concrete barriers along the South Service Road on the Westchester-bound side between Peartree Avenue to Pinkney Avenue; parking will be prohibited on the bridge side of the South Service Road; parking will remain available along the opposite curb. This phase is expected to continue through the end of 2027. Regular updates will be provided as work progresses. One traffic lane will be maintained at all times. These closures are necessary to rehabilitate the Boston Road Bridge over the Hutchinson River. As permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "53351bc3c9301c34",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brooklyn",
+          "category": null,
+          "name": "Union Street Bridge over the Gowanus Canal",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Thursday December 10th, 2026, to Wednesday December 23rd, 2026, the bridge will be fully closed to motorists, cyclists and pedestrians Tuesday night into Wednesday morning from 11pm to 5am, Thursday night into Friday morning from 11pm to 5am, Saturday (daytime) from 7am to 2pm. During this work pedestrians and cyclists may use Carroll Street, as an alternative route. An extended closure may be required based on field conditions as the work progresses. These closures are necessary to conduct repairs to the safety gates on the Union Street Bridge over the Gowanus Canal. As permitted by NYCDOT Bridges."
+        }
+      }
+    ],
+    "modified": [
+      {
+        "key": "da5585f6f290466f",
+        "changes": {
+          "description": {
+            "from": "As of Monday November 16th, 2026, through Friday December 11th, 2026, the Bronx-bound right lane will be closed from 7am to 3pm, additionally, alternating center-lane will be closed in either direction from 10am to 2pm. These closures are in addition to the current Manhattan-bound right lane and adjacent sidewalk closures. At least one lane in each direction will be available at all times. Lanes will reopen normally each day after 3pm. These closures are necessary for the continued structural steel repairs on the Broadway Bridge as permitted by NYCDOT Bridges.",
+            "to": "As of Monday December 14th, 2026, through Friday January 8th, 2027, the Bronx-bund right travel lane will be closed from 7am to 3pm. Additionally alternating center lane closures in either direction will take place from 10am to 2pm. Lanes will reopen normally each day after 3pm. These closures are in addition to the current Manhattan-bound right lane and adjacent sidewalk closures. At least one lane of traffic and the North-bound sidewalk will remain open at all times. These closures are necessary for the continued structural steel repairs on the Broadway Bridge as permitted by NYCDOT Bridges."
+          },
+          "updated": {
+            "from": false,
+            "to": true
+          }
+        }
+      },
+      {
+        "key": "a955db609ba36922",
+        "changes": {
+          "description": {
+            "from": "As of Monday November 16th, 2026, and intermittently through Friday December 11th, 2026, a full bridge closure will take place in either northbound or southbound direction of the bridge (not at the same time) weeknights from 12:01am to 5am. Traffic will return to its original configuration after work hours. The closures are necessary to conduct structural repairs on the Hutchinson River Parkway Bridge as permitted by NYCDOT Bridges.",
+            "to": "As of Monday December 14th, 2026, and intermittently through Wednesday 30th, 2026, a full bridge closure will take place in either northbound or southbound direction of the bridge (not at the same time) weeknights from 12:01am to 5am. Traffic will return to its original configuration after work hours. The closures are necessary to conduct structural repairs on the Hutchinson River Parkway Bridge as permitted by NYCDOT Bridges."
+          },
+          "updated": {
+            "from": false,
+            "to": true
+          }
+        }
+      },
+      {
+        "key": "5fa1b3a964ecd03a",
+        "changes": {
+          "updated": {
+            "from": true,
+            "to": false
+          }
+        }
+      },
+      {
+        "key": "c024396434a563a6",
+        "changes": {
+          "updated": {
+            "from": true,
+            "to": false
+          }
+        }
+      },
+      {
+        "key": "7b3ce820af9c068c",
+        "changes": {
+          "description": {
+            "from": "As of Monday November 16th, 2026, through Friday December 11th, 2026, a single lane in either direction (but not at the same time) will be closed from 11pm to 5am, and a double lane will be closed from 1am to 5am Monday to Friday. One open traffic lane in each direction opposite direction will be maintained at all times. Traffic will return to its normal configuration after work hours. These closures are necessary to facilitate the continued rehabilitation work on the Belt Parkway Bridge over 26th Avenue as permitted by NYCDOT Bridges.",
+            "to": "As of Monday December 14th, 2026, through Friday January 8th, 2027, a single lane in either direction (but not at the same time) will be closed from 11pm to 5am, and a double lane will be closed from 1am to 5am Monday to Friday. One open traffic lane in each direction opposite direction will be maintained at all times. Traffic will return to its normal configuration after work hours. These closures are necessary to facilitate the continued rehabilitation work on the Belt Parkway Bridge over 26th Avenue as permitted by NYCDOT Bridges."
+          },
+          "updated": {
+            "from": false,
+            "to": true
+          }
+        }
+      },
+      {
+        "key": "6ef13efd992fd989",
+        "changes": {
+          "description": {
+            "from": "As of Sunday November 15th, 2026, and intermittently through Tuesday November 24th, 2026, an overnight full bridge closure will take place nightly, Sunday to Tuesday from 11pm to 5am, and daytime Saturdays from 7am to 2pm. The bridge will be fully closed to traffic during these working hours. Metropolitan Avenue may be used as an alternate route. These closures are necessary for continued structural repairs of the Grand Street Bridge over Newtown Creek. permitted by NYCDOT Bridges.",
+            "to": "As of Sunday November 29th, 2026, and intermittently through Saturday December 12th, 2026, an overnight full bridge closure will take place nightly, Sunday to Tuesday from 11pm to 5am, and daytime Saturdays from 7am to 2pm. The bridge will be fully closed to traffic during these working hours. Metropolitan Avenue may be used as an alternate route. These closures are necessary for continued structural repairs of the Grand Street Bridge over Newtown Creek. permitted by NYCDOT Bridges."
+          }
+        }
+      },
+      {
+        "key": "ab673aec7afc4106",
+        "changes": {
+          "description": {
+            "from": "As of Monday November 2nd, 2026,intermittently through Friday November 27th, 2026, a single vehicular lane closure will take place in either Brooklyn-bound or Queens-bound direction (not at the same time) from 11pm to 5am. The Brooklyn-bound travel and bike lane will not be affected. The Queens-bound bike lane will be closed to cyclists. Saturday work may also be required from 7 a.m. to 1 p.m. These closures are necessary for conducting maintenance on Metropolitan Avenue Bridge over Newtown Creek, as permitted by NYCDOT Bridges.",
+            "to": "As of Monday November 30th, 2026, intermittently through Thursday December 24th, 2026, a single vehicular lane closure will take place in either Brooklyn-bound or Queens-bound direction (not at the same time) from 11pm to 5am. The Brooklyn-bound travel and bike lane will not be affected. The Queens-bound bike lane will be closed to cyclists. Saturday work may also be required from 7 a.m. to 1 p.m. These closures are necessary for conducting maintenance on Metropolitan Avenue Bridge over Newtown Creek, as permitted by NYCDOT Bridges."
+          }
+        }
+      },
+      {
+        "key": "28d25314408d42c0",
+        "changes": {
+          "description": {
+            "from": "As of Monday November 16th, 2026, and intermittently through December 11th, 2026, a single lane will be closed on either Eastbound or Westbound direction (not at the same time) from 11pm to 5am Monday to Friday. During repairs, the bike lanes will be open on both directions. One lane of traffic in each direction will be maintained at all times. Traffic will be restored to its original configuration after work hours. These closures are necessary for the continued repairs on Greenpoint Avenue Bridge, as permitted by NYCDOT Bridges.",
+            "to": "As of Monday December 14th, 2026, and intermittently through Friday January 8th, 2027, a single lane will be closed on either Eastbound or Westbound direction (not at the same time) from 11pm to 5am Monday to Friday. During repairs, the bike lanes will be open on both directions. One lane of traffic in each direction will be maintained at all times. Traffic will be restored to its original configuration after work hours. These closures are necessary for the continued repairs on Greenpoint Avenue Bridge, as permitted by NYCDOT Bridges."
+          },
+          "updated": {
+            "from": false,
+            "to": true
+          }
+        }
+      },
+      {
+        "key": "9881a527b518d685",
+        "changes": {
+          "updated": {
+            "from": true,
+            "to": false
+          }
+        }
+      },
+      {
+        "key": "11bf62275ead40fe",
+        "changes": {
+          "updated": {
+            "from": true,
+            "to": false
+          }
+        }
+      }
+    ],
+    "missing": [
+      {
+        "key": "c74116a57fea2cb7",
+        "fields": {
+          "page": "weekly",
+          "kind": "event",
+          "section": "Brooklyn",
+          "section_id": "brooklyn",
+          "category": "Festivals, Parades and Events",
+          "name": "Santa Land 7th Annual Community Parade",
+          "embargo": null,
+          "updated": false,
+          "streets": {
+            "Formation": [
+              "Washington Avenue between Atlantic Avenue and Dean Street"
+            ],
+            "Route": [
+              "Washington Avenue between Atlantic Avenue and Eastern Parkway",
+              "Eastern Parkway between Washington Avenue and Plaza Street East",
+              "Vanderbilt Avenue between Plaza Street East and Atlantic Avenue",
+              "Atlantic Avenue between Vanderbilt Avenue and Fort Greene Place"
+            ],
+            "Dispersal": [
+              "Atlantic Avenue between Fort Greene Place and Flatbush Avenue"
+            ]
+          },
+          "description": "The following streets will be closed Saturday December 5th, 2026, for Santa Land 7th Annual Community Parade event at the Discretion of the NYPD in Brooklyn"
+        }
+      },
+      {
+        "key": "c068e5b9aca9c86c",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Hillside Avenue Bridge over Cross Island Parkway",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "On Thursday December 3, 4, and 7th, 2026 from 7am to 3pm the Southern sidewalk will be closed to pedestrians. The Northern sidewalk will remain open to pedestrians. All travel lanes will remain open at all times. These closures are necessary to install guide rails on the south half of the Hillside Avenue Bridge as permitted by NYCDOT Bridges. As of Monday November 9th, 2026, to Friday December 4th, 2026, Single-lane closures on the Cross Island Parkway will take place weekdays from 9am to 7pm Monday to Friday, and Weekends Saturday from 8am to 6pm, Sunday 9am to 6pm. At least one lane in each direction will be maintained at all times. Northern sidewalk will be open to pedestrians and southern sidewalk will be closed. Traffic will return to its original configuration after work hours. These closures are necessary to continue the rehabilitation of the southern half of Hillside Avenue Bridge as permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "0833a12512a5c667",
+        "fields": {
+          "page": "weekly",
+          "kind": "event",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": "Festivals, Parades and Events",
+          "name": "Parade on Rockaway",
+          "embargo": null,
+          "updated": false,
+          "streets": {
+            "Formation": [
+              "130th Street between Foch Boulevard and Rockaway Boulevard"
+            ],
+            "Route": [
+              "Rockaway Boulevard between 130th Street and 143rd Street"
+            ],
+            "Dispersal": [
+              "143rd Street between Sutter Avenue and Rockaway Boulevard"
+            ]
+          },
+          "description": "The following streets will be closed Saturday December 5th, 2026, for the Parade on Rockaway event at the Discretion of the NYPD in Queens"
+        }
+      }
+    ],
     "unchanged_keys": [
       "9a127f2b1a3cf74d",
       "383c05fe0b7a7657",
-      "da5585f6f290466f",
-      "a955db609ba36922",
       "61c09e84193f6529",
-      "5fa1b3a964ecd03a",
       "7369ee22b72e5ad1",
-      "c024396434a563a6",
-      "7b3ce820af9c068c",
-      "c74116a57fea2cb7",
-      "6ef13efd992fd989",
-      "ab673aec7afc4106",
-      "28d25314408d42c0",
       "9a822eff8626c105",
-      "9881a527b518d685",
-      "c068e5b9aca9c86c",
-      "11bf62275ead40fe",
       "0877fc39d1a97f08",
-      "0833a12512a5c667",
       "03d01a417fbf5c99",
       "8b16253cb23c60cc"
     ]
