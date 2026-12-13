@@ -1,11 +1,11 @@
-# Run 20261212T040851Z — SUCCESS
+# Run 20261213T024938Z — SUCCESS
 
 - Dataset: Street Closures due to Construction Activities by Block
 - Source URL: https://data.cityofnewyork.us/resource/i6b5-j7bu.json
 - Source last updated (UTC): 2026-12-08T20:02:56Z
-- Fetched at (UTC): 2026-12-12T04:08:51Z
+- Fetched at (UTC): 2026-12-13T02:49:38Z
 - Rows fetched: 1937  |  normalized: 1937
-- Log: logs/20261212T040851Z.log
+- Log: logs/20261213T024938Z.log
 
 ## Changes vs 20261208T222123Z
 | added | modified | unchanged | missing |
