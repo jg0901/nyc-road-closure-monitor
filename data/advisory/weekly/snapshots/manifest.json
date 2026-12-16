@@ -530,6 +530,16 @@
       "row_count": 25,
       "fetched_at_utc": "2026-12-15T08:36:41Z",
       "raw_path": "data/advisory/weekly/raw/20261215T083641Z.advisory.html.gz"
+    },
+    {
+      "run_id": "20261216T050019Z",
+      "status": "success",
+      "snapshot_written": false,
+      "deduplicated_to": "20261212T040853Z",
+      "snapshot_hash": "913321151f0dcfde95971a6131f52827feebb7fcd7779bc493773f4459d9c21d",
+      "row_count": 25,
+      "fetched_at_utc": "2026-12-16T05:00:19Z",
+      "raw_path": "data/advisory/weekly/raw/20261216T050019Z.advisory.html.gz"
     }
   ]
 }
