@@ -1,5 +1,5 @@
 {
-  "run_id": "20261216T201609Z",
+  "run_id": "20261217T171212Z",
   "status": "success",
   "error": null,
   "warnings": [
@@ -10,7 +10,7 @@
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
     "dataset_name": "NYC DOT Weekend Traffic Advisory",
     "source_rows_updated_at_utc": null,
-    "fetched_at_utc": "2026-12-16T20:16:10Z",
+    "fetched_at_utc": "2026-12-17T17:12:12Z",
     "pages": 1
   },
   "counts": {
@@ -42,17 +42,17 @@
   },
   "field_change_counts": {},
   "snapshot": {
-    "run_id": "20261216T201609Z",
+    "run_id": "20261217T171212Z",
     "status": "success",
     "snapshot_written": false,
     "deduplicated_to": "20261216T050019Z",
     "snapshot_hash": "338a88e6f020ead6e91b0498265c9bdd547bb022932e77610d294f6c30e75edf",
     "row_count": 161,
-    "fetched_at_utc": "2026-12-16T20:16:10Z",
-    "raw_path": "data/advisory/weekend/raw/20261216T201609Z.advisory.html.gz"
+    "fetched_at_utc": "2026-12-17T17:12:12Z",
+    "raw_path": "data/advisory/weekend/raw/20261217T171212Z.advisory.html.gz"
   },
   "compared_to_run_id": "20261216T050019Z",
-  "log_path": "logs/advisory/weekend/20261216T201609Z.log",
+  "log_path": "logs/advisory/weekend/20261217T171212Z.log",
   "diff": {
     "counts": {
       "added": 0,

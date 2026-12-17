@@ -1,11 +1,11 @@
-# Run 20261216T201609Z — SUCCESS
+# Run 20261217T171212Z — SUCCESS
 
 - Dataset: NYC DOT Weekend Traffic Advisory
 - Source URL: https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml
 - Source last updated (UTC): n/a
-- Fetched at (UTC): 2026-12-16T20:16:10Z
+- Fetched at (UTC): 2026-12-17T17:12:12Z
 - Rows fetched: 161  |  normalized: 161
-- Log: logs/advisory/weekend/20261216T201609Z.log
+- Log: logs/advisory/weekend/20261217T171212Z.log
 
 ## Warnings
 - 1 location(s) listed more than once in the same section; keys suffixed
