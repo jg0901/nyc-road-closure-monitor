@@ -1,0 +1,16 @@
+{
+  "source_id": "nyc_dot_weekend_traffic_advisory",
+  "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
+  "fetched_at_utc": "2026-12-18T16:45:06Z",
+  "bytes": 58163,
+  "request_log": [
+    {
+      "url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
+      "params": null,
+      "status": 200,
+      "attempt": 1,
+      "elapsed_ms": 55
+    }
+  ],
+  "dataset_metadata": {}
+}
