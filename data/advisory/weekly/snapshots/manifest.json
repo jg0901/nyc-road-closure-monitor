@@ -148,6 +148,31 @@
         "absent_fields": [],
         "parse_warnings": []
       }
+    },
+    {
+      "run_id": "20261219T155229Z",
+      "snapshot_hash": "b6e5088dff83403b1a04c7d2b9d89137a1b9b58e331d6826cd8e911691172d1a",
+      "path": "data/advisory/weekly/snapshots/20261219T155229Z.snapshot.json.gz",
+      "row_count": 20,
+      "fetched_at_utc": "2026-12-19T15:52:29Z",
+      "source_rows_updated_at_utc": null,
+      "raw_path": "data/advisory/weekly/raw/20261219T155229Z.advisory.html.gz",
+      "quality": {
+        "row_count": 20,
+        "ok": true,
+        "by_kind": {
+          "closure": 19,
+          "event": 1
+        },
+        "sections": 8,
+        "updated_flagged": 1,
+        "duplicate_key_count": 0,
+        "null_key_rows": 0,
+        "missing_required": {},
+        "unparseable_dates": {},
+        "absent_fields": [],
+        "parse_warnings": []
+      }
     }
   ],
   "runs": [
@@ -570,6 +595,15 @@
       "row_count": 25,
       "fetched_at_utc": "2026-12-18T16:45:06Z",
       "raw_path": "data/advisory/weekly/raw/20261218T164505Z.advisory.html.gz"
+    },
+    {
+      "run_id": "20261219T155229Z",
+      "status": "success",
+      "snapshot_written": true,
+      "snapshot_hash": "b6e5088dff83403b1a04c7d2b9d89137a1b9b58e331d6826cd8e911691172d1a",
+      "row_count": 20,
+      "fetched_at_utc": "2026-12-19T15:52:29Z",
+      "raw_path": "data/advisory/weekly/raw/20261219T155229Z.advisory.html.gz"
     }
   ]
 }
