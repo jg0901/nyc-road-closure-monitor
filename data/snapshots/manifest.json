@@ -688,6 +688,16 @@
       "row_count": 1324,
       "fetched_at_utc": "2026-12-23T17:52:51Z",
       "raw_path": "data/raw/20261223T175251Z.raw.json.gz"
+    },
+    {
+      "run_id": "20261224T174139Z",
+      "status": "success",
+      "snapshot_written": false,
+      "deduplicated_to": "20261221T201232Z",
+      "snapshot_hash": "e89a19d73970bd05754bb6223b129f42719ab25372d176f69bfc62c0c50a2c82",
+      "row_count": 1324,
+      "fetched_at_utc": "2026-12-24T17:41:39Z",
+      "raw_path": "data/raw/20261224T174139Z.raw.json.gz"
     }
   ]
 }
