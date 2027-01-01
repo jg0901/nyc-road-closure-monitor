@@ -1,0 +1,240 @@
+{
+  "run_id": "20270101T185030Z",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "source": {
+    "source_id": "nyc_dot_weekly_traffic_advisory",
+    "source_url": "https://www.nyc.gov/html/dot/html/motorist/weektraf.shtml",
+    "dataset_name": "NYC DOT Weekly Traffic Advisory",
+    "source_rows_updated_at_utc": null,
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
+    "pages": 1
+  },
+  "counts": {
+    "rows_fetched": 17,
+    "rows_normalized": 17,
+    "diff": {
+      "added": 5,
+      "modified": 2,
+      "unchanged": 10,
+      "missing": 3
+    }
+  },
+  "quality": {
+    "row_count": 17,
+    "ok": true,
+    "by_kind": {
+      "closure": 15,
+      "event": 2
+    },
+    "sections": 8,
+    "updated_flagged": 5,
+    "duplicate_key_count": 0,
+    "null_key_rows": 0,
+    "missing_required": {},
+    "unparseable_dates": {},
+    "absent_fields": [],
+    "parse_warnings": []
+  },
+  "field_change_counts": {
+    "updated": 2,
+    "description": 1
+  },
+  "snapshot": {
+    "run_id": "20270101T185030Z",
+    "status": "success",
+    "snapshot_written": true,
+    "snapshot_hash": "72b77b2eacb2ae12e4da1d73289cc70084628d75d8deb832fd30940ff4b16b5b",
+    "row_count": 17,
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
+    "raw_path": "data/advisory/weekly/raw/20270101T185030Z.advisory.html.gz"
+  },
+  "compared_to_run_id": "20261226T165018Z",
+  "log_path": "logs/advisory/weekly/20270101T185030Z.log",
+  "diff": {
+    "counts": {
+      "added": 5,
+      "modified": 2,
+      "unchanged": 10,
+      "missing": 3
+    },
+    "field_change_counts": {
+      "updated": 2,
+      "description": 1
+    },
+    "added": [
+      {
+        "key": "fa37a86b75ed443e",
+        "fields": {
+          "page": "weekly",
+          "kind": "event",
+          "section": "Manhattan",
+          "section_id": "manhattan",
+          "category": "Festivals, Parades and Events",
+          "name": "49th Annual Three Kings Day Parade",
+          "embargo": null,
+          "updated": false,
+          "streets": {
+            "Formation": [
+              "106th Street between 5th Avenue and Park Avenue"
+            ],
+            "Route": [
+              "106th Street between Park Avenue and Third Avenue",
+              "Third Avenue between 106th Street and 116th Street",
+              "116th Street between Third Avenue and Park Avenue",
+              "Park Avenue between 115th Street and 116th Street"
+            ],
+            "Dispersal": [
+              "115th Street between Park Avenue and Madison Avenue"
+            ]
+          },
+          "description": "The following streets will be closed Wednesday January 6th, 2027, for the 49th Annual Three Kings Day Parade event at the Discretion of the NYPD in Manhattan"
+        }
+      },
+      {
+        "key": "1fc6285a65b69139",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 174th Street Bridge over the Sheridan Expressway/Bronx River/Amtrak",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Monday January 4th, 2027, through Friday January 15th, 2027, alternating eastbound and westbound lane closures will take place for three nights from 11pm to 5am Monday to Friday. One lane of traffic in each direction will be maintained at all times. Traffic will be restored to its original configuration after work hours. This work is necessary to conduct repairs on the 174th Street Bridge as permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "435fe1128674a4c1",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Brooklyn/Queens",
+          "section_id": "brqn",
+          "category": null,
+          "name": "Hunters Point Avenue Bridge over Dutch Kills",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Thursday January 7th, 2027, a full bridge closure will take place on Thursday nights into Friday mornings from 11pm to 5am through January 28th, 2027. All vehicular and pedestrian traffic will be diverted to adjacent bridges over the Newtown Creek. Traffic will return to normal configuration after work hours. This work is necessary for the continued repairs on the Hunters Point Avenue Bridge over Dutch Kills as permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "7f3ea2d3ee7f90c9",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Brooklyn/Queens",
+          "section_id": "brqn",
+          "category": null,
+          "name": "Pulaski Bridge over Newtown Creek",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Monday January 4th, 2027, and intermittently through Friday January 29th, 2027, there will be an alternating single right lane closure. Single right lane closures will be required in either the northbound (Queens-bound) or southbound (Brooklyn-bound) direction weeknights between 11pm and 5am. At least one lane in each direction will be maintained at all times. Traffic will return to normal configuration after work hours. This work is necessary to"
+        }
+      },
+      {
+        "key": "115db01c07dc1812",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Borden Avenue Bridge over Dutch Kills between 27 Avenue and Review Avenue",
+          "embargo": null,
+          "updated": true,
+          "streets": {},
+          "description": "As of Tuesday January 5th, 2027, a full bridge closure will take place on Tuesday nights into Wednesday mornings from 11pm to 5am through January 27th, 2027. All vehicular and pedestrian traffic will be diverted to adjacent bridges over the Newtown Creek. Traffic will return to normal configuration after work hours. This work is necessary for the continued repairs on the Borden Avenue Bridge over Dutch Kills as permitted by NYCDOT Bridges."
+        }
+      }
+    ],
+    "modified": [
+      {
+        "key": "d91beeae0944f155",
+        "changes": {
+          "updated": {
+            "from": true,
+            "to": false
+          }
+        }
+      },
+      {
+        "key": "9881a527b518d685",
+        "changes": {
+          "description": {
+            "from": "As of Monday December 7th, 2026, through Thursday December 31st, 2026, the south sidewalk will be closed to pedestrians. The newly reconstructed north sidewalk of the bridge will be open. Lane closure on 130th Avenue will remain necessary Monday to Friday from 7am to 7pm, Saturday 8am to 6pm, and Sunday from 9am to 6pm. The newly reconstructed north sidewalk of the bridge will be open. One lane in each direction will be maintained. Traffic lanes will return to normal configuration after work hours. This work is necessary for the continued rehabilitation work of the south sidewalk of the 130 Avenue Bridge over the Belt Parkway as permitted by NYCDOT Bridges.",
+            "to": "As of Monday January 4th, 2027, through Friday January 29th, 2027, the south sidewalk will be closed to pedestrians. The newly reconstructed north sidewalk of the bridge will be open. Lane closure on 130th Avenue will remain necessary Monday to Friday from 7am to 7pm, Saturday 8am to 6pm, and Sunday from 9am to 6pm. The newly reconstructed north sidewalk of the bridge will be open. One lane in each direction will be maintained. Traffic lanes will return to normal configuration after work hours. This work is necessary for the continued rehabilitation work of the south sidewalk of the 130 Avenue Bridge over the Belt Parkway as permitted by NYCDOT Bridges."
+          },
+          "updated": {
+            "from": false,
+            "to": true
+          }
+        }
+      }
+    ],
+    "missing": [
+      {
+        "key": "a955db609ba36922",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "Hutchinson River Parkway Bridge over the Hutchinson River",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "As of Monday December 14th, 2026, and intermittently through Wednesday December 30th, 2026, a full bridge closure will take place in either northbound or southbound direction of the bridge (not at the same time) weeknights from 12:01am to 5am. Traffic will return to its original configuration after work hours. The closures are necessary to conduct structural repairs on the Hutchinson River Parkway Bridge as permitted by NYCDOT Bridges."
+        }
+      },
+      {
+        "key": "5fa1b3a964ecd03a",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Brooklyn",
+          "section_id": "brooklyn",
+          "category": null,
+          "name": "Brooklyn Queens Expressway",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "One lane and shoulder Staten Island-bound BQE from Brooklyn Bridge to Columbia Heights will be closed early morning hours from 1am to 5am intermittently until December 31st, 2026, (no lane closures during the Holiday weekend). These lanes closures are required for the rehabilitation of the BQE over Old Fulton Street and are dependent on the weather and field conditions. These closures are necessary for the maintenance and repair of the WIM system and are dependent on weather and field conditions as permitted by NYCDOT."
+        }
+      },
+      {
+        "key": "9a822eff8626c105",
+        "fields": {
+          "page": "weekly",
+          "kind": "closure",
+          "section": "Queens",
+          "section_id": "queens",
+          "category": null,
+          "name": "Northbound Clearview Expressway Exits 4E/4W",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "The exit ramps to Westbound and Eastbound Long Island Expressway will be reduced from two to one lane 24/7 from November 16, 2026, to December 31, 2026, for maintenance as permitted by NYSDOT."
+        }
+      }
+    ],
+    "unchanged_keys": [
+      "89f1a6181797dbdd",
+      "383c05fe0b7a7657",
+      "8c7b537c5c192574",
+      "737a5c881f320b9a",
+      "da5585f6f290466f",
+      "09ea9540d5788dc0",
+      "c024396434a563a6",
+      "7b3ce820af9c068c",
+      "28d25314408d42c0",
+      "11bf62275ead40fe"
+    ]
+  }
+}

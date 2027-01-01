@@ -1,0 +1,176 @@
+{
+  "run_id": "20270101T185030Z",
+  "status": "success",
+  "error": null,
+  "warnings": [],
+  "source": {
+    "source_id": "nyc_dot_weekend_traffic_advisory",
+    "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
+    "dataset_name": "NYC DOT Weekend Traffic Advisory",
+    "source_rows_updated_at_utc": null,
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
+    "pages": 1
+  },
+  "counts": {
+    "rows_fetched": 81,
+    "rows_normalized": 81,
+    "diff": {
+      "added": 0,
+      "modified": 1,
+      "unchanged": 80,
+      "missing": 1
+    }
+  },
+  "quality": {
+    "row_count": 81,
+    "ok": true,
+    "by_kind": {
+      "closure": 81
+    },
+    "sections": 4,
+    "updated_flagged": 0,
+    "duplicate_key_count": 0,
+    "null_key_rows": 0,
+    "missing_required": {},
+    "unparseable_dates": {},
+    "absent_fields": [],
+    "parse_warnings": []
+  },
+  "field_change_counts": {
+    "description": 1
+  },
+  "snapshot": {
+    "run_id": "20270101T185030Z",
+    "status": "success",
+    "snapshot_written": true,
+    "snapshot_hash": "1ab198cf62bdc6b7142241b9b57029b5ac088c2e8a5bf0124b989bdcd9831025",
+    "row_count": 81,
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
+    "raw_path": "data/advisory/weekend/raw/20270101T185030Z.advisory.html.gz"
+  },
+  "compared_to_run_id": "20261229T184714Z",
+  "log_path": "logs/advisory/weekend/20270101T185030Z.log",
+  "diff": {
+    "counts": {
+      "added": 0,
+      "modified": 1,
+      "unchanged": 80,
+      "missing": 1
+    },
+    "field_change_counts": {
+      "description": 1
+    },
+    "added": [],
+    "modified": [
+      {
+        "key": "e2b9a3fc5f344acd",
+        "changes": {
+          "description": {
+            "from": null,
+            "to": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump."
+          }
+        }
+      }
+    ],
+    "missing": [
+      {
+        "key": "e2b9a3fc5f344acd-2",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 142nd Street between Wales Avenue and Southern Boulevard",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump.",
+          "occurrence": 2
+        }
+      }
+    ],
+    "unchanged_keys": [
+      "7b3dc8ac3eea49d3",
+      "6bd04ebad57bb26a",
+      "10f4e31577af5459",
+      "89c8d31e1d4ee1f5",
+      "d76e3797c9cb0a1f",
+      "e8d326c14a177cb5",
+      "90e49f57a7b72bfc",
+      "0316bb8e4d1c175a",
+      "3d2a5ec71658d9f7",
+      "e99d27560ec67df0",
+      "66a2a176affe2741",
+      "4677ec784abafff2",
+      "05e28a1badeb1a61",
+      "7661f27365bac0cf",
+      "fdfb9cf6a93ec27f",
+      "9bde9d533cbeeae1",
+      "2f213dd9927ed7ba",
+      "15b809c8c8457ec5",
+      "8127ff8d44a45b45",
+      "ce7499f8b386e554",
+      "df6646e44e49bdea",
+      "3090fa65b01e0734",
+      "1a9a10a851914b03",
+      "b281c50408178122",
+      "ff9b002ad4bbf833",
+      "4582d5e33171223b",
+      "f1d1298eeee8df30",
+      "b5d4f4f1e2ebd4e5",
+      "47909d3f737f9b0d",
+      "e2ff44e1b55b6a98",
+      "2822aaea634545b6",
+      "6aa32fb8f533f4ff",
+      "52929ab0ea291f2b",
+      "75b32f43b060a8c9",
+      "adffe71b5735332a",
+      "e521c95fcae1fae0",
+      "e745752270df6df8",
+      "746518a600353cc4",
+      "dad428ff573bee16",
+      "62af31b04d6e4079",
+      "0b7941601e404158",
+      "42ad60cbaf26e7ae",
+      "21f4d94eef419390",
+      "a1c58b707467472d",
+      "1a7bdf09881062c9",
+      "12e01d6a189c5b48",
+      "e5a25c20ae832331",
+      "07205fa362160e93",
+      "36e44d85ec3ea7ee",
+      "cdc2b0337cb48040",
+      "bc92b0ce1d7b04cf",
+      "44942ee43253cef2",
+      "3e8096cfb44d0a44",
+      "55c959a4cb85e764",
+      "ecd13f116335d714",
+      "2fc40cfb53524959",
+      "a805f140a0aedda6",
+      "705a05a020ab03e7",
+      "7ef76cfcf36da626",
+      "c34c94557a195011",
+      "afd471169428698d",
+      "1a62fc5f0073973b",
+      "01ae2f312bbd5b47",
+      "9f3159031dd29100",
+      "204bdb57b34822e7",
+      "9a378d819a0a8406",
+      "d5c5f24a0fa8c08a",
+      "ead744ab9b7eaf9c",
+      "7a3e93ae6542d53c",
+      "91475361f5af4443",
+      "e4c82e18559e685c",
+      "f20c3f3703cb870f",
+      "7aa4efebbbe5ff3e",
+      "d3aea5a9eef21924",
+      "da5964b1bb86a3f1",
+      "aa2f142fdf93cc1a",
+      "c8ff3f8e465a1072",
+      "56a7bfcb0b35315b",
+      "8ad45d2591e41e75",
+      "d9061ad6565e3fed"
+    ]
+  }
+}

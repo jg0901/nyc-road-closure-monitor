@@ -1,33 +1,31 @@
 {
-  "run_id": "20261231T183959Z",
+  "run_id": "20270101T185030Z",
   "status": "success",
   "error": null,
-  "warnings": [
-    "1 location(s) listed more than once in the same section; keys suffixed"
-  ],
+  "warnings": [],
   "source": {
     "source_id": "nyc_dot_weekend_traffic_advisory",
     "source_url": "https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml",
     "dataset_name": "NYC DOT Weekend Traffic Advisory",
     "source_rows_updated_at_utc": null,
-    "fetched_at_utc": "2026-12-31T18:39:59Z",
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
     "pages": 1
   },
   "counts": {
-    "rows_fetched": 82,
-    "rows_normalized": 82,
+    "rows_fetched": 81,
+    "rows_normalized": 81,
     "diff": {
       "added": 0,
-      "modified": 0,
-      "unchanged": 82,
-      "missing": 0
+      "modified": 1,
+      "unchanged": 80,
+      "missing": 1
     }
   },
   "quality": {
-    "row_count": 82,
-    "ok": false,
+    "row_count": 81,
+    "ok": true,
     "by_kind": {
-      "closure": 82
+      "closure": 81
     },
     "sections": 4,
     "updated_flagged": 0,
@@ -36,34 +34,62 @@
     "missing_required": {},
     "unparseable_dates": {},
     "absent_fields": [],
-    "parse_warnings": [
-      "1 location(s) listed more than once in the same section; keys suffixed"
-    ]
+    "parse_warnings": []
   },
-  "field_change_counts": {},
+  "field_change_counts": {
+    "description": 1
+  },
   "snapshot": {
-    "run_id": "20261231T183959Z",
+    "run_id": "20270101T185030Z",
     "status": "success",
-    "snapshot_written": false,
-    "deduplicated_to": "20261229T184714Z",
-    "snapshot_hash": "cc344f22faf30e3b810a256e9d97867f68aa68b0a30e3edd5b68c12a6df834a6",
-    "row_count": 82,
-    "fetched_at_utc": "2026-12-31T18:39:59Z",
-    "raw_path": "data/advisory/weekend/raw/20261231T183959Z.advisory.html.gz"
+    "snapshot_written": true,
+    "snapshot_hash": "1ab198cf62bdc6b7142241b9b57029b5ac088c2e8a5bf0124b989bdcd9831025",
+    "row_count": 81,
+    "fetched_at_utc": "2027-01-01T18:50:30Z",
+    "raw_path": "data/advisory/weekend/raw/20270101T185030Z.advisory.html.gz"
   },
   "compared_to_run_id": "20261229T184714Z",
-  "log_path": "logs/advisory/weekend/20261231T183959Z.log",
+  "log_path": "logs/advisory/weekend/20270101T185030Z.log",
   "diff": {
     "counts": {
       "added": 0,
-      "modified": 0,
-      "unchanged": 82,
-      "missing": 0
+      "modified": 1,
+      "unchanged": 80,
+      "missing": 1
     },
-    "field_change_counts": {},
+    "field_change_counts": {
+      "description": 1
+    },
     "added": [],
-    "modified": [],
-    "missing": [],
+    "modified": [
+      {
+        "key": "e2b9a3fc5f344acd",
+        "changes": {
+          "description": {
+            "from": null,
+            "to": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump."
+          }
+        }
+      }
+    ],
+    "missing": [
+      {
+        "key": "e2b9a3fc5f344acd-2",
+        "fields": {
+          "page": "weekend",
+          "kind": "closure",
+          "section": "Bronx",
+          "section_id": "bronx",
+          "category": null,
+          "name": "East 142nd Street between Wales Avenue and Southern Boulevard",
+          "embargo": null,
+          "updated": false,
+          "streets": {},
+          "description": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump.",
+          "occurrence": 2
+        }
+      }
+    ],
     "unchanged_keys": [
       "7b3dc8ac3eea49d3",
       "6bd04ebad57bb26a",
@@ -90,8 +116,6 @@
       "1a9a10a851914b03",
       "b281c50408178122",
       "ff9b002ad4bbf833",
-      "e2b9a3fc5f344acd",
-      "e2b9a3fc5f344acd-2",
       "4582d5e33171223b",
       "f1d1298eeee8df30",
       "b5d4f4f1e2ebd4e5",
