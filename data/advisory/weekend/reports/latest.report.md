@@ -1,25 +1,16 @@
-# Run 20270101T185030Z — SUCCESS
+# Run 20270102T172300Z — SUCCESS
 
 - Dataset: NYC DOT Weekend Traffic Advisory
 - Source URL: https://www.nyc.gov/html/dot/html/motorist/wkndtraf.shtml
 - Source last updated (UTC): n/a
-- Fetched at (UTC): 2027-01-01T18:50:30Z
+- Fetched at (UTC): 2027-01-02T17:23:00Z
 - Rows fetched: 81  |  normalized: 81
-- Log: logs/advisory/weekend/20270101T185030Z.log
+- Log: logs/advisory/weekend/20270102T172300Z.log
 
-## Changes vs 20261229T184714Z
+## Changes vs 20270101T185030Z
 | added | modified | unchanged | missing |
 |---|---|---|---|
-| 0 | 1 | 80 | 1 |
-
-Fields changed:
-- `description`: 1
-
-### modified (showing 1 of 1)
-- `e2b9a3fc5f344acd` {"description": {"from": null, "to": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump."}}
-
-### missing (showing 1 of 1)
-- `e2b9a3fc5f344acd-2` {"page": "weekend", "kind": "closure", "section": "Bronx", "section_id": "bronx", "category": null, "name": "East 142nd Street between Wales Avenue and Southern Boulevard", "embargo": null, "updated": false, "streets": {}, "description": "This street will be closed from 8am to 6pm Saturday through February 28, 2027 for use of concrete pump.", "occurrence": 2}
+| 0 | 0 | 81 | 0 |
 
 ## Quality
 - key check ok: True  |  exact duplicate rows dropped: 0  |  key collisions (different content): 0  |  null-key rows: 0
